@@ -159,6 +159,7 @@ footer .links a:hover{text-decoration:underline}
 .doc li{margin:4px 0}
 .doc a{text-decoration:underline;text-underline-offset:3px}
 .doc .updated{color:var(--sub);font-size:13px;margin:0 0 24px}
+.doc section{scroll-margin-top:120px}
 .doc .updated+.updated{margin-top:-18px}
 .doc nav.lang{display:flex;flex-wrap:wrap;gap:4px 14px;margin:0 0 24px}
 .doc nav.lang a{font-size:14px;padding:8px 0}
