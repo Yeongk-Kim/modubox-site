@@ -1,683 +1,683 @@
 {
   "_comment": "'유튜브' 탭 영상 목록. 공식 YouTube Data API v3 로 6시간마다 만든다 — 손으로 적지 않는다(보는 라디오 전달문 130). 영상 번호·제목·올린 때뿐이고 영상도 썸네일 그림도 담지 않는다.",
-  "fetchedOn": "2026-12-12",
+  "fetchedOn": "2026-12-13",
   "lists": {
     "yt-UChlgI3UHCOnwUGzWzbJ3H5w": [
       {
-        "videoId": "xemRCljxacQ",
-        "title": "태양광이 바꾼 사막...양도 웃고 목동도 웃었다 / YTN",
-        "published": "2026-12-12T21:49:47Z"
+        "videoId": "aIDgVCgUwVU",
+        "title": "거듭 급소 때린 미국 사실상 '승리 선언'…'셧다운'이란 \"경제 대공황 상태\" [이슈픽] / YTN",
+        "published": "2026-12-13T06:22:58Z"
       },
       {
-        "videoId": "pa38MJvAeko",
-        "title": "앱으로 부르면 차만 온다...판교 '원격운전' 현장 가보니 / YTN",
-        "published": "2026-12-12T21:47:36Z"
+        "videoId": "ii-IYFh4UAI",
+        "title": "미·우크라 통화 '충격 정황'…걷잡을 수 없이 커지는 확전 위기 '초비상' [이슈픽] / YTN",
+        "published": "2026-12-13T05:27:54Z"
       },
       {
-        "videoId": "PRSmlUBqTW4",
-        "title": "초지능 AI의 반란...곳곳에서 '징후' 포착 / YTN",
-        "published": "2026-12-12T21:43:28Z"
+        "videoId": "w6CqUa5mshY",
+        "title": "내일 청문보고서 채택...국힘 \"국민은 이미 부적격 결론\" / YTN",
+        "published": "2026-12-13T13:07:29Z"
       },
       {
-        "videoId": "59nqpZkiefc",
-        "title": "공장 멈추고 개인정보 털리고...'클라우드' 보안 비상 / YTN",
-        "published": "2026-12-12T21:42:50Z"
+        "videoId": "004kDATyGC4",
+        "title": "이 대통령 \"허위사실은 사회악\"... 20여 분 뒤 한준호 \"책임 묻겠다\" / YTN",
+        "published": "2026-12-13T13:02:16Z"
       },
       {
-        "videoId": "cMmdbDBOlII",
-        "title": "'성탄 휴전·포로 교환' 발표했지만...공습 공방 속 불씨 여전 / YTN",
-        "published": "2026-12-12T21:42:23Z"
+        "videoId": "EYhmXH6ZJ9U",
+        "title": "이란, 결국 맞닥뜨린 '경제 대공황'…미 꺼내 든 '승리 선언' [에디터픽] / YTN",
+        "published": "2026-12-13T12:43:59Z"
       },
       {
-        "videoId": "K8tJufCPkv8",
-        "title": "초유의 대법원장 탄핵심판 열쇠 쥔 헌재...'이해충돌' 변수 / YTN",
-        "published": "2026-12-12T21:38:03Z"
+        "videoId": "v5ZunxhLRes",
+        "title": "\"젤렌스키는 G20 회원 아냐\"…트럼프, 정상회의 앞두고 선 긋기 [이 장면]",
+        "published": "2026-12-13T12:26:35Z"
       },
       {
-        "videoId": "LawoSDDQtxY",
-        "title": "트럼프, G20서 시진핑과 별도 만찬...백악관 \"합의 발표 없을 듯\" / YTN",
-        "published": "2026-12-12T21:37:43Z"
+        "videoId": "3w0nR-V9Zz4",
+        "title": "인형에 의지하던 '아기 원숭이 펀치' 사망에 전 세계 팬들 '충격' [자막뉴스] / YTN",
+        "published": "2026-12-13T10:43:55Z"
       },
       {
-        "videoId": "Qhj3cNAnOpw",
-        "title": "민주 \"사법부 독립, 방탄복 아냐\"…국민의힘 \"12·10 탄핵 내란\" [뉴스START] 다시보기 2026년 12월 13일  / YTN",
-        "published": "2026-12-12T21:36:42Z"
+        "videoId": "QBdnfyfJ1cM",
+        "title": "'인형 엄마' 품은 아기 원숭이 '펀치' 죽음에 전 세계 팬들 애도 / YTN",
+        "published": "2026-12-13T10:22:16Z"
       },
       {
-        "videoId": "RACvwcppn94",
-        "title": "기자가 인공지능으로 '딸깍' 만든 노래...주인은 누구? / YTN",
-        "published": "2026-12-12T21:13:59Z"
+        "videoId": "f3V25JWxS4Y",
+        "title": "대학총학생회 공동대응·로스쿨 반발...이번 주 여론 분수령 / YTN",
+        "published": "2026-12-13T10:11:53Z"
       },
       {
-        "videoId": "PEJoA5NFHcY",
-        "title": "별 3억 개 담은 로먼...우주망원경의 진화 / YTN",
-        "published": "2026-12-12T21:12:50Z"
+        "videoId": "XdI7p0UBtX4",
+        "title": "이 대통령 \"허위사실은 사회악\"... 20여 분 뒤 한준호 \"책임 묻겠다\" / YTN",
+        "published": "2026-12-13T10:07:52Z"
       },
       {
-        "videoId": "TRO753BQPgo",
-        "title": "하루 화장실 수십 번...궤양성 대장염, 숨은 염증까지 뽑아야 / YTN",
-        "published": "2026-12-12T21:12:13Z"
+        "videoId": "LGYrR_Ptm5k",
+        "title": "한준호 '허위사실' 대응...조희대 탄핵심판 본격화 / YTN",
+        "published": "2026-12-13T10:07:39Z"
       },
       {
-        "videoId": "-oNuWTvL4Vk",
-        "title": "법 무시하는 지방의원들...이해충돌 수의계약 만연 / YTN",
-        "published": "2026-12-12T21:08:50Z"
+        "videoId": "3UeQaIHZ6yI",
+        "title": "푸틴이 '마이애미 G20' 안 간 이유는...\"젤렌스키도 올까 봐\" / YTN",
+        "published": "2026-12-13T10:07:18Z"
       },
       {
-        "videoId": "GsUwTu-7XPY",
-        "title": "'소지만 했다' 안 통한다...AI 부정행위 처벌 범위는 / YTN",
-        "published": "2026-12-12T21:08:11Z"
+        "videoId": "2gKufuHq6c0",
+        "title": "폭설 사흘 만에 또 40cm 온다...강원 산간 '설상가상' / YTN",
+        "published": "2026-12-13T09:46:56Z"
       },
       {
-        "videoId": "BCr9fHp29hA",
-        "title": "금융권부터 대기업까지...잇단 해킹에 경찰 진땀 / YTN",
-        "published": "2026-12-12T21:07:58Z"
+        "videoId": "xWelHScrLAw",
+        "title": "이 대통령, 분당 아파트 사금융 논란 첫 반박...\"조작 비난, 명예훼손\" / YTN",
+        "published": "2026-12-13T09:22:24Z"
       },
       {
-        "videoId": "mhRwVsNMx4Q",
-        "title": "어디든 방문 가능한데...'택배 기사 위장' 처벌은 못 해 / YTN",
-        "published": "2026-12-12T21:07:38Z"
+        "videoId": "lUZ9zz7W-9c",
+        "title": "이 대통령, 미국·페루 순방길 올라...한미 정상회담·방산 협력 주목 / YTN",
+        "published": "2026-12-13T09:21:52Z"
       }
     ],
     "yt-UCTHCOPwqNfZ0uiKOvFyhGwg": [
       {
-        "videoId": "_pJyx4o0HbI",
-        "title": "[🔴속보] \"포근하다더니 날씨 또 돌변\"…남부 최대 60㎜ '물벼락'·강원 산간엔 최고 30㎝ 대설 쏟아진다(26.12.13) / 연합뉴스TV(YonhapnewsTV)",
-        "published": "2026-12-12T16:00:15Z"
+        "videoId": "yMsEoMbwgPo",
+        "title": "서울대 총학부터 전국 로스쿨생 1천여 명까지…대법원장 탄핵에 등장한 '대학 시국선언 지도' 봤더니 [이슈ZIP] / 연합뉴스TV(YonhapnewsTV)",
+        "published": "2026-12-13T13:00:19Z"
       },
       {
-        "videoId": "YY41eH9WjbA",
-        "title": "[🔴속보] 세르비아 폭약공장서 폭발…1,600명 부상│추가 폭발 우려에 마을 전체 대피령…\"사보타주도 의심\" / 연합뉴스TV(YonhapnewsTV)(26.12.13)",
-        "published": "2026-12-12T15:30:41Z"
+        "videoId": "AbtxkZxx1SE",
+        "title": "푸틴이 마이에미 G20 직접 안 간 진짜 이유…\"젤렌스키도 부를까 봐\" 크렘린궁의 속내[이슈ZIP] / 연합뉴스TV(YonhapnewsTV)",
+        "published": "2026-12-13T12:00:05Z"
       },
       {
-        "videoId": "4yPhxtjXV5s",
-        "title": "'가능한 사랑', BBC 올해 최고의 영화 26편 선정 [이슈ZIP] / 연합뉴스TV(YonhapnewsTV)",
-        "published": "2026-12-12T13:44:52Z"
+        "videoId": "B3wPAiUdPOA",
+        "title": "靑 \"한준호와 '청문회날 문자' 오간 상대방, 청와대관계자 아냐\" / 연합뉴스TV (YonhapnewsTV)",
+        "published": "2026-12-13T11:33:58Z"
       },
       {
-        "videoId": "r2eOEpsYLIM",
-        "title": "이재용 장녀 이원주 취업 근황…장남 이지호, UAE 아크부대 지원 [이슈ZIP] / 연합뉴스TV(YonhapnewsTV)",
-        "published": "2026-12-12T13:42:00Z"
+        "videoId": "h22x65gvcAY",
+        "title": "美 80여 개 도시가 함께 기린 중국계 요리사…11살 아들은 아직 아빠의 죽음 모른다｜\"가족 만나러 비행기 예약…결국 못타\"[이슈ZIP] / 연합뉴스TV(YonhapnewsTV)",
+        "published": "2026-12-13T11:00:12Z"
       },
       {
-        "videoId": "zzp1dxbrqaI",
-        "title": "[🔴속보] 대구과학고 학생회 '조희대 탄핵' 고교 첫 시국선언 / 연합뉴스TV(YonhapnewsTV)",
-        "published": "2026-12-12T13:39:41Z"
+        "videoId": "hRbkqWX-TcU",
+        "title": "[날씨] 내일 전국 흐리고 강한 바람…강원 산지 최대 40㎝ 눈 / 연합뉴스TV (YonhapnewsTV)",
+        "published": "2026-12-13T10:28:51Z"
       },
       {
-        "videoId": "kQMDo-pApzc",
-        "title": "계엄 비판했던 대학생들…이번엔 탄핵 반대 시국선언｜일각선 찬성 목소리도 [이슈ZIP] / 연합뉴스TV(YonhapnewsTV)",
-        "published": "2026-12-12T13:33:07Z"
+        "videoId": "t7SwHZ7CGG4",
+        "title": "강원 산지 모레까지 40㎝ 이상 폭설…더 위험한 '습설' 쏟아진다 [뉴스쏙] / 연합뉴스TV(YonhapnewsTV)",
+        "published": "2026-12-13T10:26:30Z"
       },
       {
-        "videoId": "pal2nU2c5jk",
-        "title": "'19년 집권' 네타냐후 결국 실각...이란 전쟁 변곡점 맞나 [뉴스쏙] / 연합뉴스TV(YonhapnewsTV)",
-        "published": "2026-12-12T13:30:43Z"
+        "videoId": "Y6ouUb8qi8g",
+        "title": "술자리서 연인·지인에 흉기 휘둘러 2명 사망…곳곳 교통사고·화재 / 연합뉴스TV (YonhapnewsTV)",
+        "published": "2026-12-13T10:23:01Z"
       },
       {
-        "videoId": "_Pnr7dl5530",
-        "title": "제주·남부 다시 겨울비…강원산간은 30㎝ 폭설 [이슈ZIP] / 연합뉴스TV(YonhapnewsTV)",
-        "published": "2026-12-12T13:28:26Z"
+        "videoId": "3Fi5hZYAXBQ",
+        "title": "與일각 \"한준호 임명해야\"…野 \"뻔뻔·협조 없어\" / 연합뉴스TV (YonhapnewsTV)",
+        "published": "2026-12-13T10:17:44Z"
       },
       {
-        "videoId": "w5T3t9iDEso",
-        "title": "[🔴속보] \"나들이 옷 따뜻하게\"…주말 영하권 추위, 다음 주 비·눈 / 연합뉴스TV(YonhapnewsTV)",
-        "published": "2026-12-12T13:21:52Z"
+        "videoId": "r3jJ-s0bcB8",
+        "title": "범여권, 曺탄핵 여론전…국힘 '범국민 서명운동' 맞불 / 연합뉴스TV (YonhapnewsTV)",
+        "published": "2026-12-13T10:07:48Z"
       },
       {
-        "videoId": "ck2HhIhEx_0",
-        "title": "'가능한 사랑' 또 세계적 호평…BBC 올해 최고의 영화 26편 선정 [뉴스쏙] / 연합뉴스TV(YonhapnewsTV)",
-        "published": "2026-12-12T13:17:28Z"
+        "videoId": "rDGzYl5nAzs",
+        "title": "[날씨] 내일 오전까지 남부 중심 비…밤부터 강원 산지 또 대설 / 연합뉴스TV (YonhapnewsTV)",
+        "published": "2026-12-13T10:06:52Z"
       },
       {
-        "videoId": "xbDMwLOhpQk",
-        "title": "조희대 탄핵안 통과 후폭풍…대학가 넘어 고등학생도 '시국선언'｜도심 곳곳 찬반집회도 [뉴스쏙] / 연합뉴스TV(YonhapnewsTV)",
-        "published": "2026-12-12T13:10:33Z"
+        "videoId": "FkHHzTOKEyw",
+        "title": "당분간 평년보다 포근하지만…강원 40cm 습설에 수요일 전국 비[이슈ZIP] / 연합뉴스TV(YonhapnewsTV)",
+        "published": "2026-12-13T10:00:07Z"
       },
       {
-        "videoId": "dnB6QgecUns",
-        "title": "삼성 아닌 구글 택한 딸…미국 시민권 포기한 아들｜이재용 자녀 남다른 행보 [뉴스쏙] / 연합뉴스TV(YonhapnewsTV)",
-        "published": "2026-12-12T08:56:24Z"
+        "videoId": "IzWMdTTG4Hw",
+        "title": "\"스폰서·피부과 의혹 모두 사실무근\"…대통령 글 26분 뒤 반박 나선 한준호 [뉴스쏙] / 연합뉴스TV(YonhapnewsTV)",
+        "published": "2026-12-13T09:56:29Z"
       },
       {
-        "videoId": "SX6zsFChtGc",
-        "title": "[탐사보도 뉴스프리즘] 정년 65세 시대 열리나…영세 사업장·청년은 '한숨' / 연합뉴스TV (YonhapnewsTV)",
-        "published": "2026-12-12T13:02:10Z"
+        "videoId": "cAv8LFxz8dw",
+        "title": "G20 불참한다던 푸틴 '화상'으로 등판한다…젤렌스키 빼고 우크라 종전 논의?｜트럼프, 젤렌스키와 언성 높였다더니 [뉴스쏙] / 연합뉴스TV(YonhapnewsTV)",
+        "published": "2026-12-13T09:53:14Z"
       },
       {
-        "videoId": "K17XnBDBhBQ",
-        "title": "정년 65세 시대 열리나…영세 사업장·청년은 '한숨' [탐사보도 뉴스프리즘] / 연합뉴스TV (YonhapnewsTV)",
-        "published": "2026-12-12T13:00:21Z"
+        "videoId": "WYoys_BVejM",
+        "title": "[🔴속보] 국경 넘는 러시아 미사일·드론 공격에 결국…독일, 폴란드·루마니아에 '탄도미사일 레이더' 전진 / 연합뉴스TV(YonhapnewsTV)",
+        "published": "2026-12-13T09:55:11Z"
       },
       {
-        "videoId": "v1hgLNfBRLQ",
-        "title": "[🔴속보] \"시한 앞두고 극적 타결\"…美임시예산안 막판 통과ㅣ3월까지 연장했지만…갈등 불씨는 여전 / 연합뉴스TV(YonhapnewsTV)",
-        "published": "2026-12-12T09:37:14Z"
+        "videoId": "z4P5ALdz72o",
+        "title": "국민의힘, '조희대 탄핵' 반박 기자간담회…\"15개 대학, 곧 공동행동 나설 예정\" / 연합뉴스TV(YonhapnewsTV)",
+        "published": "2026-12-13T09:53:54Z"
       }
     ],
     "yt-UCcQTRi69dsVYHN3exePtZ1A": [
       {
-        "videoId": "1U4z_pYAgW0",
-        "title": "[🔴이슈] 말 끊고 한숨 쉬고 비웃고...AI 비서에 상담사들 '현타'/2026년 12월 13일(일)/KBS",
-        "published": "2026-12-12T06:56:39Z"
+        "videoId": "euxsujTzgVg",
+        "title": "[🔴이슈] 한준호 \"유흥업소·스폰서 사실무근\"…국민의힘 \"채택 협조 못해\"/2026년 12월 13일(일)/KBS",
+        "published": "2026-12-13T09:15:26Z"
       },
       {
-        "videoId": "WdGlY0qy540",
-        "title": "[🔴LIVE] 멈추지 않는다! KBS 뉴스24",
-        "published": "2026-12-12T18:52:04Z"
+        "videoId": "2msPoLvwt9M",
+        "title": "[🔴이슈] \"나토 대신 바로 친다\" 악에 받친 폴란드...푸틴 도발에 유럽 '불바다' 일촉즉발/2026년 12월 13일(일)/KBS",
+        "published": "2026-12-12T23:46:28Z"
       },
       {
-        "videoId": "91OGQ7Jg504",
-        "title": "[이슈] 6년 만에 '최악'…옷·신발 '직격탄'/잘나가던 사장님도 투잡 '필수'/2026년 12월 12일(토)/KBS",
-        "published": "2026-12-12T17:01:57Z"
+        "videoId": "3HZ3xe3eSIg",
+        "title": "[날씨] 모레(15일)까지 강원산지 40cm 이상 대설…남부·동해안 비 / KBS 2026.12.13.",
+        "published": "2026-12-13T13:09:32Z"
       },
       {
-        "videoId": "lxWbOrWnFj0",
-        "title": "[이슈] 엔화 박살나자 지옥 재현된 일본 근황/번화가마다 절규...벼랑 끝 특단의 조치 /2026년 12월 12일(토)/KBS",
-        "published": "2026-12-12T16:28:14Z"
+        "videoId": "WgBV3rrr4G4",
+        "title": "세계 1위의 저력! 서승재·김원호, 배드민턴 왕중왕전 2연패 / KBS 2026.12.13.",
+        "published": "2026-12-13T12:55:14Z"
       },
       {
-        "videoId": "mvTobaDGSLs",
-        "title": "[이슈] 줄서서 샀던 3백만 원대 명품 롱패딩...\"한물 갔지\" 돈값 못하는 국민 패딩 몰락/2026년 12월 12일(토)/KBS",
-        "published": "2026-12-12T16:18:36Z"
+        "videoId": "FTv7lql0fJs",
+        "title": "“이정후도 넘었다” 김도영, 연봉 220% 폭등…단숨에 8억 원! [9시 뉴스] / KBS 2026.12.13.",
+        "published": "2026-12-13T12:52:36Z"
       },
       {
-        "videoId": "fhyuX5mBa44",
-        "title": "[🔴이슈] 엔화 박살나자 지옥 재현된 일본 근황/번화가마다 절규...벼랑 끝 특단의 조치/2026년 12월 13일(일)/KBS",
-        "published": "2026-12-12T13:30:21Z"
+        "videoId": "EJ91hP6wLUM",
+        "title": "정관장, 길었던 5연패 늪 탈출!…블로킹 15개로 실바 제압 [9시 뉴스] / KBS 2026.12.13.",
+        "published": "2026-12-13T12:49:14Z"
       },
       {
-        "videoId": "LZPHIFMmYmI",
-        "title": "[🔴이슈] 7년 만에 최다·사망자 급증...질병청 \"독감 접종,지금이라도\"/2026년 12월 12일(토)/KBS",
-        "published": "2026-12-12T06:53:57Z"
+        "videoId": "DUVxlxVQ4Qs",
+        "title": "SK ‘득점왕 출신’ 신인 고찬유 났다…선두 정관장 꺾고 2연승 [9시 뉴스] / KBS 2026.12.13.",
+        "published": "2026-12-13T12:47:57Z"
       },
       {
-        "videoId": "3u5k7asb0T8",
-        "title": "[🔴이슈] 책가방만 덩그러니...우크라 '아비규환' 25명 사망 16명 부상, 푸틴 \"전쟁 지속\"/2026년 12월 12일(토)/KBS",
-        "published": "2026-12-12T07:34:41Z"
+        "videoId": "vnb1SFApPu0",
+        "title": "‘AI 예술시대’라지만 “결정하는 주체는 예술가, 사람” [9시 뉴스] / KBS 2026.12.13.",
+        "published": "2026-12-13T12:46:50Z"
       },
       {
-        "videoId": "i-rSabKAOjI",
-        "title": "[풀영상] 뉴스9 : 국민의힘 “대법원장 탄핵 기각해야”…민주당 “탄핵은 정당한 견제” – 2026년 12월 12일(토) / KBS",
-        "published": "2026-12-12T12:52:57Z"
+        "videoId": "nam1WsU3b6c",
+        "title": "[풀영상] 뉴스9 : 여 “위헌·위법 반복…탄핵 불가피”·야 “민주화운동 세력이 시국선언 대상 전락”…헌재, 내일 첫 전체 회의 - 2026년 12월 13일(일) / KBS",
+        "published": "2026-12-13T12:44:45Z"
       },
       {
-        "videoId": "AqlGNYoJ80Q",
-        "title": "[날씨] 내일(13일), 남부·동해안에 비나 눈…강원 산지 또다시 폭설 / KBS 2026.12.12.",
-        "published": "2026-12-12T12:40:21Z"
+        "videoId": "MtadhdgB88g",
+        "title": "미 전역서 ‘피살 중국계 이민자’ 추모…소년범 엄벌론 확산 [9시 뉴스] / KBS 2026.12.13.",
+        "published": "2026-12-13T12:44:18Z"
       },
       {
-        "videoId": "Rnfiggk38WA",
-        "title": "광주, 가까스로 1부 잔류 성공…이랜드는 승격 문턱서 또 좌절 [9시 뉴스] / KBS 2026.12.12.",
-        "published": "2026-12-12T12:37:30Z"
+        "videoId": "I6Za8xYDa50",
+        "title": "파타야서 한국인 여성 사망…2주간 시신 옆에서 지낸 남성 체포 [9시 뉴스] / KBS 2026.12.13.",
+        "published": "2026-12-13T12:39:45Z"
       },
       {
-        "videoId": "-hn6rQMlCX8",
-        "title": "MLB 강타자보다 초등학생이 더 어려운 괴물 류현진 [9시 뉴스] / KBS 2026.12.12.",
-        "published": "2026-12-12T12:33:15Z"
+        "videoId": "wtrHvrYOOXQ",
+        "title": "‘3명 사상’ 운전자 구속…“사람 죽였다” 잡고 보니 [9시 뉴스] / KBS 2026.12.13.",
+        "published": "2026-12-13T12:28:20Z"
       },
       {
-        "videoId": "I1qrX-f8tgM",
-        "title": "“가족의 모습은 달라져도”…가족의 의미 되새기는 ‘미세스 다웃파이어’ [9시 뉴스] / KBS 2026.12.12.",
-        "published": "2026-12-12T12:31:25Z"
+        "videoId": "WbHUXzQRdMs",
+        "title": "강원 산지에 또 큰눈…모레(15일)까지 최고 40cm ‘습설’ [9시 뉴스] / KBS 2026.12.13.",
+        "published": "2026-12-13T12:28:15Z"
       },
       {
-        "videoId": "1YFS2xu2mOg",
-        "title": "무기 자립 꿈꾸는 베트남…K-방산 ‘맞춤형 협력’ 모색 [9시 뉴스] / KBS 2026.12.12.",
-        "published": "2026-12-12T12:29:11Z"
+        "videoId": "iR5BafKyvEA",
+        "title": "세르비아 폭발 사상자 천 8백 명 규모…고의 폭발 가능성도 [9시 뉴스] / KBS 2026.12.13.",
+        "published": "2026-12-13T12:27:19Z"
       },
       {
-        "videoId": "7VUCyOmh7mc",
-        "title": "연말 휴전 동의했지만…러시아 ‘대공습’에 민간인 수십 명 희생 [9시 뉴스] / KBS 2026.12.12.",
-        "published": "2026-12-12T12:28:05Z"
+        "videoId": "OAGM4JV62O4",
+        "title": "10대들 차량 훔쳐 타고 30여km 도주…신호등 들이받고 멈춰 [9시 뉴스] / KBS 2026.12.13.",
+        "published": "2026-12-13T12:24:56Z"
       }
     ],
     "yt-UCF4Wxdo3inmxP-Y59wXDsFw": [
       {
-        "videoId": "1dZTmfiUm3E",
-        "title": "살상 허용치 '나자 20'..잔혹한 계산법..3살 6살 딸 죽었는데...\"우리는 톱니바퀴일뿐\" - [핫이슈PLAY] MBC뉴스 2026년 12월 13일",
-        "published": "2026-12-12T15:48:49Z"
+        "videoId": "w_N0Ykw6DMo",
+        "title": "與 \"조희대 헌법위반\" 野 \"서명운동 돌입\", 첫 회의 앞둔 헌재..'탄핵 여론전' 격돌 - [핫이슈PLAY] MBC뉴스 2026년 12월 13일",
+        "published": "2026-12-13T11:29:04Z"
       },
       {
-        "videoId": "NWo6Lb5z5uU",
-        "title": "\"인용하면 헌재 문 닫게 해야\"‥\"그게 사법부 겁박\" - [LIVE] MBC 뉴스 2026년 12월 13일",
-        "published": "2026-12-12T21:41:20Z"
+        "videoId": "At0Lt2woZwQ",
+        "title": "'하아..이럴수가' 12월 열사병..日도 이상징후 속출..\"하루 129건 경보\" 거대 회오리·극한폭우 美도시 쑥대밭 - [핫이슈PLAY] MBC뉴스 2026년 12월 13일",
+        "published": "2026-12-13T10:10:15Z"
       },
       {
-        "videoId": "j6ABB7VJc68",
-        "title": "'담뱃불로 지지고'..'차 훔쳐 질주'..\"나 촉법!\"..만 14→13세 하향 추진..재범 방지는 '숙제' - [핫이슈PLAY] MBC뉴스 2026년 12월 12일",
-        "published": "2026-12-12T16:45:23Z"
+        "videoId": "WIj6dYGH2tc",
+        "title": "[MBC 탐사기획 스트레이트 365회] 방송사에서 크루즈까지‥어느 경영학자의 '대학 왕국' | 스트레이트 365회 (26.12.13)",
+        "published": "2026-12-13T12:54:28Z"
       },
       {
-        "videoId": "mxcBv8vCzPI",
-        "title": "'흙수저' 새 총리 탄생..네타냐후 '반대 시위' 독려..유럽 \"환영\"..트럼프 \"탁월할 것\"..중동 정세 '요동' - [핫이슈PLAY] MBC뉴스 2026년 12월 12일",
-        "published": "2026-12-12T16:10:58Z"
+        "videoId": "ozcsig2gjJM",
+        "title": "[MBC 탐사기획 스트레이트 365회] \"돈다발로 산다\"는 '꿈의 직장'‥항구의 '60년 왕국' | 스트레이트 365회 (26.12.13)",
+        "published": "2026-12-13T12:45:10Z"
       },
       {
-        "videoId": "-08KUNEhp0c",
-        "title": "국민의힘 '조희대 대법원장 탄핵·이재명 재판취소' 울산 규탄대회 - [끝까지LIVE] MBC중계방송 2026년 12월 12일",
-        "published": "2026-12-12T14:03:48Z"
+        "videoId": "gtevSWkKRIo",
+        "title": "이 대통령 \"허위사실 선동 엄벌해야\"…26분 뒤 한준호 \"허위사실 유포 책임 물을 것\"‥임명 강행하나 - [풀영상] MBC 뉴스데스크 2026년 12월 13일",
+        "published": "2026-12-13T12:35:56Z"
       },
       {
-        "videoId": "Hy4U3oigq9M",
-        "title": "\"다 그러고 산대\" 황망한 절규..범죄 피해자 가족들의 ‘끝나지 않는 그날’ - [핫이슈PLAY] MBC뉴스 2026년 12월 12일",
-        "published": "2026-12-12T12:00:23Z"
+        "videoId": "PrR5rE_Gjq8",
+        "title": "이 대통령 \"허위사실 선동 엄벌해야\"…26분 뒤 한준호 \"허위사실 유포 책임 물을 것\"‥임명 강행하나 - [LIVE] MBC 뉴스데스크 & 스트레이트 2026년 12월 13일",
+        "published": "2026-12-13T12:13:30Z"
       },
       {
-        "videoId": "wJOHmdikOVk",
-        "title": "[이슈 Pick? Pick!] 울산 찾은 국민의힘 \"탄핵은 독재\"‥민주 \"계엄이 독재\" (2026.12.12)",
-        "published": "2026-12-12T12:36:54Z"
+        "videoId": "mqUIU16D-HY",
+        "title": "[이슈 Pick? Pick!] \"허위사실 책임 묻겠다\" 한준호 임명 수순‥\"국민 우습게 여기나\" (2026.12.13)",
+        "published": "2026-12-13T12:02:04Z"
       },
       {
-        "videoId": "P-DiUbK_vgQ",
-        "title": "풀려나자마자..35분 만에 '슈퍼챗' 6백만원..재구속 요청 '불발'..피해자들 결집? - [핫이슈PLAY] MBC뉴스 2026년 12월 12일",
-        "published": "2026-12-11T12:45:31Z"
+        "videoId": "3EZjSg76TYI",
+        "title": "[날씨] 밤부터 남부 중심 비‥강원 산지 많은 눈 (2026.12.13/뉴스데스크/MBC)",
+        "published": "2026-12-13T11:56:34Z"
       },
       {
-        "videoId": "hvTrhQCtbE0",
-        "title": "울산 찾은 국민의힘 \"탄핵은 독재\"..민주 \"계엄이 독재\" - [풀영상] MBC 뉴스데스크 2026년 12월 12일",
-        "published": "2026-12-12T12:26:35Z"
+        "videoId": "g5Mi45cw8KQ",
+        "title": "'1순위 vs 2순위' 첫 맞대결‥'김승우가 웃었다' (2026.12.13/뉴스데스크/MBC)",
+        "published": "2026-12-13T11:50:40Z"
       },
       {
-        "videoId": "GgE0_kOxCyg",
-        "title": "[날씨] 내일 남부·제주 곳곳 비‥강원 산지 다시 많은 눈 (2026.12.12/뉴스데스크/MBC)",
-        "published": "2026-12-12T12:16:52Z"
+        "videoId": "6QBH7LDXXi4",
+        "title": "세계 1위 입증한 왕중왕전‥\"최종전에서 유종의 미\" (2026.12.13/뉴스데스크/MBC)",
+        "published": "2026-12-13T11:47:33Z"
       },
       {
-        "videoId": "-sV_XtNGNkw",
-        "title": "[스포츠 영상] 류현진·구자욱, 야구 꿈나무 위해‥'일일 지도자 변신!' (2026.12.12/뉴스데스크/MBC)",
-        "published": "2026-12-12T12:14:39Z"
+        "videoId": "h9wMA7w5MBw",
+        "title": "AI와 한국적인 캐럴 만들었더니‥서울시향의 특별한 도전 (2026.12.13/뉴스데스크/MBC)",
+        "published": "2026-12-13T11:46:00Z"
       },
       {
-        "videoId": "5T7VP0GVQS4",
-        "title": "'최소 실점 승리' 서승재·김원호‥왕중왕전 2연패 '눈앞' (2026.12.12/뉴스데스크/MBC)",
-        "published": "2026-12-12T12:11:33Z"
+        "videoId": "BAn_ZnLTzik",
+        "title": "\"새벽배송도 늦다\" 10여 분 만에 집 앞까지 '퀵커머스' (2026.12.13/뉴스데스크/MBC)",
+        "published": "2026-12-13T11:42:19Z"
       },
       {
-        "videoId": "Y13XuSSz7mc",
-        "title": "'극장골'로 기사회생‥광주, 1부 잔류 성공 (2026.12.12/뉴스데스크/MBC)",
-        "published": "2026-12-12T12:04:56Z"
+        "videoId": "ZiBMT99U3xA",
+        "title": "\"우리가 모두 재키다\"‥추모 넘어 \"법을 바꿔라\" 번진 분노 (2026.12.13/뉴스데스크/MBC)",
+        "published": "2026-12-13T11:38:17Z"
       },
       {
-        "videoId": "lYYTIqZHxOc",
-        "title": "'어벤져스' 예매 100만 돌파‥아이맥스 선점 '듄'과 격돌 (2026.12.12/뉴스데스크/MBC)",
-        "published": "2026-12-12T11:58:25Z"
+        "videoId": "pVC5GOew8E4",
+        "title": "'삼전닉스' 시총 절반 아래로 뚝‥오라클·마이크론 호재 되나? (2026.12.13/뉴스데스크/MBC)",
+        "published": "2026-12-13T11:34:58Z"
+      },
+      {
+        "videoId": "CpvlLwRNfI0",
+        "title": "[단독] 수천만 원 내고 '꿈의 직장'?‥포항항 60년의 비밀 (2026.12.13/뉴스데스크/MBC)",
+        "published": "2026-12-13T11:32:24Z"
       }
     ],
     "yt-UCkinYTS9IHqOEwR1Sze2JTw": [
       {
-        "videoId": "i14ZZUv1XDg",
-        "title": "[LIVE] SBS 7시 뉴스 / 12/13(일)",
-        "published": "2026-12-12T08:16:38Z"
+        "videoId": "2nW4mfHEK34",
+        "title": "[🔴이슈] \"젊어서 괜찮겠지\" 방심했다가 '헉'.. 2030 당뇨·통풍·대장암 폭증 / SBS 실시간 라이브",
+        "published": "2026-12-11T02:06:10Z"
       },
       {
-        "videoId": "UG9xSiZ4cII",
-        "title": "[🔴이슈] '엔스케일 쇼크' 나스닥 급락..국내는 또 한 번 '검은 금요일' / SBS 실시간 라이브",
-        "published": "2026-12-12T04:50:48Z"
+        "videoId": "iYheDKK4G4Q",
+        "title": "[🔴이슈] 관광비자로 '가짜 난민' 신청.. 외국인 범죄자 놀이터 된 한국 / SBS 실시간 라이브",
+        "published": "2026-12-13T12:46:07Z"
       },
       {
-        "videoId": "xlcOjrshZ9U",
-        "title": "[🔴이슈] '최장수 총리'서 밀려난 네타냐후..새 정부 들어선 이스라엘 / SBS 실시간 라이브",
-        "published": "2026-12-12T04:51:05Z"
+        "videoId": "UVTIhcbkLYk",
+        "title": "서울대도 '탄핵 반대' 시국선언…일부 대학 다음주 거리 집회 예고 外 - SBS 8뉴스 다시보기 / 12/13(일)",
+        "published": "2026-12-13T12:33:10Z"
       },
       {
-        "videoId": "I-e7l9ZQkwc",
-        "title": "[🔴이슈] 한준호, 임명 강행? 자진 사퇴? '한 방' 없었지만 '논란'도 그대로…'상습 거짓말 논란' 속 한준호 청문회 후폭풍 / SBS 이슈 라이브",
-        "published": "2026-12-12T12:48:22Z"
+        "videoId": "VliNYfcSVmI",
+        "title": "[🔴이슈] \"40대는 하지 마라\".. 영포티에 긁혔다면 보세요 / SBS 실시간 라이브",
+        "published": "2026-12-13T12:32:21Z"
       },
       {
-        "videoId": "qoRcfqIZEQE",
-        "title": "[🔴이슈] '락스 주사' 피해자 증언 '경악' \"온몸을 쇠파이프로 맞은 것 같았다\"...주사에 '락스' 섞고 \"괜찮으세요?\" / SBS 실시간 라이브",
-        "published": "2026-12-12T12:37:06Z"
+        "videoId": "M3kTrnj4TZk",
+        "title": "[날씨] 동해안·제주 모레까지 비..강원 산지 폭설 / SBS 8뉴스",
+        "published": "2026-12-13T12:08:31Z"
       },
       {
-        "videoId": "yWq_MrIshhU",
-        "title": "[🔴이슈] 잇따르는 '아시아계' 폭행..\"증오범죄 수사\" 요구엔 머뭇 / 촉법소년 14세→13세 미만으로..73년 만에 하향 / SBS 실시간 라이브",
-        "published": "2026-12-11T07:11:38Z"
+        "videoId": "CuU41yPS0vE",
+        "title": "놀라운 점프력..김명진 '인유어페이스 덩크슛' / SBS 8뉴스",
+        "published": "2026-12-13T12:07:44Z"
       },
       {
-        "videoId": "ovDg_Teye8I",
-        "title": "국힘, 울산서 '조희대 탄핵' 규탄대회…민주 \"궤변 멈추고 헌재 심판대로\" 外 - SBS 8뉴스 다시보기 / 12/12(토)",
-        "published": "2026-12-12T11:59:58Z"
+        "videoId": "Y4K0OMgL1lY",
+        "title": "시즌 신인 최다 23득점..KCC '허 씨 형제'에 완승 / SBS 8뉴스",
+        "published": "2026-12-13T12:06:58Z"
       },
       {
-        "videoId": "XZD0X8FN5WE",
-        "title": "[날씨/XR] '쌀쌀'한 주말 계속..곳곳 비·눈 쏟아져 / SBS 8뉴스",
-        "published": "2026-12-12T11:49:59Z"
+        "videoId": "1g9ngHwAZjI",
+        "title": "'세계 1위' 자존심 지켰다..왕중왕전 2연패 달성 / SBS 8뉴스",
+        "published": "2026-12-13T12:05:50Z"
       },
       {
-        "videoId": "QFM8ZWRXTI0",
-        "title": "단일 기술로 역대급 점수..말리닌의 고난도 점프 / SBS 8뉴스",
-        "published": "2026-12-12T11:48:05Z"
+        "videoId": "H_Es7bLHDqI",
+        "title": "연봉도 홈런..6년차 최고 신기록 '8억 원' / SBS 8뉴스",
+        "published": "2026-12-13T12:05:11Z"
       },
       {
-        "videoId": "kifYOLcCZ9I",
-        "title": "이랜드 출신 아이데일 역전골..광주, 극적인 잔류 / SBS 8뉴스",
-        "published": "2026-12-12T11:47:02Z"
+        "videoId": "MkxE2p7GrKI",
+        "title": "상위 20%가 순자산 2/3 차지..쏠림 심화 / SBS 8뉴스",
+        "published": "2026-12-13T11:57:14Z"
       },
       {
-        "videoId": "mTj7JZGXoMs",
-        "title": "34분 만에 준결승 완승.. 2연패까지 1승 남았다! / SBS 8뉴스",
-        "published": "2026-12-12T11:46:24Z"
+        "videoId": "lfFHdiCgHkU",
+        "title": "이상민 전 장관 대법원 판결, 내일 생중계 예정 / SBS 8뉴스",
+        "published": "2026-12-13T11:56:37Z"
       },
       {
-        "videoId": "dMBs0zuIL_s",
-        "title": "핵심 광물 확보 전쟁..폐자원까지 '빗장' / SBS 8뉴스",
-        "published": "2026-12-12T11:33:44Z"
+        "videoId": "8AZu0qMOUck",
+        "title": "서울시향의 파격 연주..구글 손잡고 사상 첫 'AI 캐럴' / SBS 8뉴스",
+        "published": "2026-12-13T11:56:07Z"
       },
       {
-        "videoId": "O6gD2U74NVc",
-        "title": "'K팝' 또 유엔 연단 섰다..이제는 전 세계 '희망의 언어'로 / SBS 8뉴스",
-        "published": "2026-12-12T11:33:12Z"
+        "videoId": "mc8TQyPmLIQ",
+        "title": "한 달 거리 열흘 만에..222개 도시 잇는 '철의 실크로드' / SBS 8뉴스",
+        "published": "2026-12-13T11:55:29Z"
       },
       {
-        "videoId": "TMkl_UnFpIw",
-        "title": "서울의 밤 '반짝' 켜졌다..'역대 최장' 겨울 축제 개막 / SBS 8뉴스",
-        "published": "2026-12-12T11:32:36Z"
+        "videoId": "wgcaHQz7qOE",
+        "title": "미 전역 추모 집회..\"아시아인의 생명은 소중하다\" / SBS 8뉴스",
+        "published": "2026-12-13T11:54:49Z"
       },
       {
-        "videoId": "hqltsf8Vx2s",
-        "title": "'펑'하더니 지진까지..세르비아 폭발물 공장 대폭발 / SBS 8뉴스",
-        "published": "2026-12-12T11:32:00Z"
+        "videoId": "XsO7ENyLl6o",
+        "title": "'오픈런'에 주말 완판 예상..소외된 고령층 / SBS 8뉴스",
+        "published": "2026-12-13T11:50:39Z"
       }
     ],
     "yt-UCsU-I-vHLiaMfV_ceaYz5rQ": [
       {
-        "videoId": "kCFlhGKrfmY",
-        "title": "[풀영상/현장] 오세훈, 조희대 탄핵반대 서명운동 현장 방문…\"폭력적 독재 막아내겠다\" (26.12.12) / JTBC News",
-        "published": "2026-12-12T15:12:11Z"
+        "videoId": "9Scfnekmqjo",
+        "title": "[LIVE] 이 대통령·한준호 26분 간격 SNS…야권 \"임명 강행?\" 반발 / JTBC News",
+        "published": "2026-12-13T10:46:54Z"
       },
       {
-        "videoId": "vZ-LFz2K9V4",
-        "title": "\"모든게 사라졌다\" 세르비아 화약 공장서 대규모 폭발…소방관 숨지는 등 700여명 사상자 발생｜지금 이 뉴스",
-        "published": "2026-12-12T14:28:41Z"
+        "videoId": "Jo80zqC4m4c",
+        "title": "[LIVE] 대자보도 찢겼다…'조희대 탄핵' 놓고 갈라진 대학가 / JTBC News",
+        "published": "2026-12-13T10:27:37Z"
       },
       {
-        "videoId": "gQrZpSbly3Y",
-        "title": "'탄핵 반대' 번지는 대학가 시국선언에…민주당 \"탄핵 소추 취지와 부합하지 않아\" 반박｜지금 이 뉴스",
-        "published": "2026-12-12T13:31:44Z"
+        "videoId": "1zXAFy3mdDc",
+        "title": "범여권 \"탄핵 않는 게 책무 방기\"…보복성 탄핵 '53페이지'로 반박 #뉴스룸모아보기 / JTBC News",
+        "published": "2026-12-13T11:30:36Z"
       },
       {
-        "videoId": "9ZWaXepMvTE",
-        "title": "민주당은 심판 준비, 국힘은 거리로…헌재도 절차 착수 #뉴스룸모아보기 / JTBC News",
-        "published": "2026-12-12T13:05:25Z"
+        "videoId": "cMzo-PEn0Dw",
+        "title": "[인터뷰] 아이언맨에서 닥터 둠으로…케빈 파이기가 밝힌 로버트 다우니 주니어의 캐스팅 비화 / JTBC 뉴스룸",
+        "published": "2026-12-13T11:28:05Z"
       },
       {
-        "videoId": "ChXq7fY_clA",
-        "title": "[날씨] 비 내리고 눈 쌓이고…강원 산지 최대 30cm 눈 예보 / JTBC 뉴스룸",
-        "published": "2026-12-12T12:19:23Z"
+        "videoId": "5He1qd4i3vY",
+        "title": "[날씨] 아침 출근길 더 춥다…모레까지 강원 산지엔 폭설 / JTBC 뉴스룸",
+        "published": "2026-12-13T11:22:06Z"
       },
       {
-        "videoId": "JFKmryCLxpw",
-        "title": "이현중 보며 키운 더 큰 꿈…박지현이 꿈꾸는 '다음 단계' / JTBC 뉴스룸",
-        "published": "2026-12-12T12:11:31Z"
+        "videoId": "O45YLVs-Soo",
+        "title": "[인터뷰] 로다주, 이번엔 최강 빌런…케빈 파이기가 밝힌 '닥터 둠' / JTBC 뉴스룸",
+        "published": "2026-12-13T11:18:11Z"
       },
       {
-        "videoId": "WPoM_E_nhgc",
-        "title": "벼랑 끝서 살아난 광주…서울 이랜드 꺾고 K리그1 잔류 / JTBC 뉴스룸",
-        "published": "2026-12-12T12:01:14Z"
+        "videoId": "V0dwAnPhkKk",
+        "title": "'배그' 보러 만 명 몰렸다…이스탄불 달군 K-게임 저력 / JTBC 뉴스룸",
+        "published": "2026-12-13T11:04:48Z"
       },
       {
-        "videoId": "D3IdB1I14S0",
-        "title": "[현장 줌인] 돼지국밥 먹으러 온다고?…대만에 번진 '부산병' 정체 / JTBC 뉴스룸",
-        "published": "2026-12-12T11:55:21Z"
+        "videoId": "EzUqSBeS0lg",
+        "title": "[속보] 한준호 \"스폰서 의혹 등 사실무근…허위사실 유포 책임 묻겠다\" [이슈PLAY] / JTBC News",
+        "published": "2026-12-13T11:03:55Z"
       },
       {
-        "videoId": "nE3_DMpwATk",
-        "title": "'AI 영화' 극장에 걸렸다…제작진이 꼽은 최대 난관은 / JTBC 뉴스룸",
-        "published": "2026-12-12T11:45:28Z"
+        "videoId": "fOoirp69pII",
+        "title": "이상민 ‘언론사 단전단수’ 상고심 14일 선고...생중계 예정 [이슈PLAY] / JTBC News",
+        "published": "2026-12-13T11:03:41Z"
       },
       {
-        "videoId": "SpS1YEnq3os",
-        "title": "영화 '업' 현실판…풍선 600개 달고 집이 두둥실 / JTBC 뉴스룸",
-        "published": "2026-12-12T11:35:20Z"
+        "videoId": "YKeex5dTnno",
+        "title": "연봉 '2억 5천→8억' 껑충…김도영, 이정후 기록도 깼다 / JTBC 뉴스룸",
+        "published": "2026-12-13T10:54:38Z"
       },
       {
-        "videoId": "WtVO1PA-oow",
-        "title": "가자전쟁에 아들 잃은 새 총리…통곡의 벽 찾아 '화합' 강조 / JTBC 뉴스룸",
-        "published": "2026-12-12T11:25:27Z"
+        "videoId": "0pHXvF7TIYE",
+        "title": "\"할머니는 햄버거집 가면 안 돼?\"…설움도 깨달음도 랩으로 / JTBC 뉴스룸",
+        "published": "2026-12-13T10:49:21Z"
       },
       {
-        "videoId": "bFFescZCD_0",
-        "title": "2주 연속 '검은 금요일'…코스피 반등 열쇠는 / JTBC 뉴스룸",
-        "published": "2026-12-12T11:15:12Z"
+        "videoId": "1r7iVOpOd98",
+        "title": "[속보] 전국 로스쿨생 1063명 탄핵 반대...\"사법권 독립 존중해야\" [이슈PLAY] / JTBC News",
+        "published": "2026-12-13T10:49:06Z"
       },
       {
-        "videoId": "97ueEtuNZAo",
-        "title": "국민의힘 “한준호, ‘형님 문자’로 자리 구걸…지명 철회해야” [이슈PLAY] / JTBC News",
-        "published": "2026-12-12T11:08:35Z"
+        "videoId": "9c-3xKDES8k",
+        "title": "\"죗값이 고작 18개월?\"…트럼프, 소년범 처벌 강화 촉구 / JTBC 뉴스룸",
+        "published": "2026-12-13T10:44:19Z"
       }
     ],
     "yt-UCG9aFJTZ-lMCHAiO1KJsirg": [
       {
-        "videoId": "G15-HKmZ3DQ",
-        "title": "[이슈] '2026헌나1' 헌법재판소 탄핵 절차 시작...주심은 비공개 / 재판관 9명 성향 '팽팽' 김상환 헌재소장 이해충돌에 격려금 논란까지 | MBN NEWS",
-        "published": "2026-12-12T18:45:01Z"
+        "videoId": "7CktZEvYmR0",
+        "title": "[다시보기] 범여권 5당 \"탄핵 안 하면 책임 방기\"…시국선언엔 \"충실한 설명 필요했다\" - MBN 뉴스센터 (2026.12.13)",
+        "published": "2026-12-13T12:03:15Z"
       },
       {
-        "videoId": "FKXuzKxLkYw",
-        "title": "[다시보기] \"궤변 멈추고 심판대\" 민주, 조희대 탄핵 여론전 총력  - MBN 뉴스센터 (2026.12.12)",
-        "published": "2026-12-12T12:27:35Z"
+        "videoId": "0Yc0kMePARU",
+        "title": "[날씨] 내일도 남부·동해안 비·눈…사흘간 강원 산지엔 40cm 폭설 [MBN 뉴스센터]",
+        "published": "2026-12-13T11:22:30Z"
       },
       {
-        "videoId": "pc5pulsxkio",
-        "title": "AI 부정행위 불신 절정…대치동은 '말하기' 열풍 [MBN 뉴스센터]",
-        "published": "2026-12-12T12:07:59Z"
+        "videoId": "1h76bBBa4dQ",
+        "title": "슈퍼 엘니뇨에 팜유 생산량 비상…라면값 괜찮을까 [MBN 뉴스센터]",
+        "published": "2026-12-13T11:21:01Z"
       },
       {
-        "videoId": "9Lfkanxhi_M",
-        "title": "12월 12일 MBN 뉴스센터 클로징 [MBN 뉴스센터]",
-        "published": "2026-12-12T12:06:58Z"
+        "videoId": "v94NjeZnb1w",
+        "title": "인기 캐릭터 굿즈까지 등장한 헌혈의집…겨울철 혈액 확보 안간힘 [MBN 뉴스센터]",
+        "published": "2026-12-13T11:20:07Z"
       },
       {
-        "videoId": "zdJy-YDnFVE",
-        "title": "내일 곳곳 다시 비·눈…빙판길 주의 [MBN 뉴스센터]",
-        "published": "2026-12-12T12:04:04Z"
+        "videoId": "2YzJtg22Uh4",
+        "title": "코뿔소에는 위치 추적 AI 목걸이, 코끼리 수색에는 드론 활용 …첨단 기술로 공존 모색 [MBN 뉴스센터]",
+        "published": "2026-12-13T11:19:15Z"
       },
       {
-        "videoId": "wcOgMwjHgeo",
-        "title": "BTS 이어 TXT도 유엔 총회장 연설…“어린이 위한 연대 촉구” [MBN 뉴스센터]",
-        "published": "2026-12-12T12:01:16Z"
+        "videoId": "YNeSOTgV4TI",
+        "title": "세르비아 폭약 공장 폭발 1700여 명 사상…\"러시아 배후 의혹설\" [MBN 뉴스센터]",
+        "published": "2026-12-13T11:12:37Z"
       },
       {
-        "videoId": "hTcEUUkXWyI",
-        "title": "풀무원 57만 명 개인정보 유출…공동현관 비번도 털려 [MBN 뉴스센터]",
-        "published": "2026-12-12T11:59:21Z"
+        "videoId": "D71YK9iooFw",
+        "title": "“사람 죽였다” 112 신고하고 ‘쿨쿨’…50대 남성 구속 [MBN 뉴스센터]",
+        "published": "2026-12-13T11:11:17Z"
       },
       {
-        "videoId": "IaiWpj0vObM",
-        "title": "'로봇 인력거' 타고 동네 한 바퀴…중국 농부의 40년 로봇 독학 [MBN 뉴스센터]",
-        "published": "2026-12-12T11:55:20Z"
+        "videoId": "ezPvJ2LKv4g",
+        "title": "'3명 사상' 약수역 돌진 60대 운전자 구속…\"도주 우려\" [MBN 뉴스센터]",
+        "published": "2026-12-13T11:10:16Z"
       },
       {
-        "videoId": "oQtXuRVRHlM",
-        "title": "'트럼프 중재' 러·우 임시휴전 합의…직전까지 이어진 키이우 공습 [MBN 뉴스센터]",
-        "published": "2026-12-12T11:53:29Z"
+        "videoId": "at8KmUyTviQ",
+        "title": "50대 남성 술자리서 흉기 휘둘러 여성 2명 사망·1명 중상 [MBN 뉴스센터]",
+        "published": "2026-12-13T11:09:20Z"
       },
       {
-        "videoId": "G6pbVqdBCX4",
-        "title": "북한 전역 '3분의 1' 바뀌었다?…김정은, 주애와 지방발전 성과 자랑 [MBN 뉴스센터]",
-        "published": "2026-12-12T11:50:49Z"
+        "videoId": "2sRxG-zXBU0",
+        "title": "강원 산지 오늘부터 또 '40cm ' 폭설 예보…'무거운 눈' 주의보 [MBN 뉴스센터]",
+        "published": "2026-12-13T10:59:58Z"
       },
       {
-        "videoId": "nXoXwa0lYMA",
-        "title": "이재용 딸, 삼성 아닌 구글 입사…데이터 관련 업무 시작 [MBN 뉴스센터]",
-        "published": "2026-12-12T11:46:55Z"
+        "videoId": "1X4x_I4sUJQ",
+        "title": "방중 직후 연이틀 민생 행보…김정은 \"설비 국산화 늘려야\" [MBN 뉴스센터]",
+        "published": "2026-12-13T10:58:41Z"
       },
       {
-        "videoId": "PZBHczgKSoI",
-        "title": "코엑스 별마당도서관 일월오봉도 트리 [MBN 영상속으로]",
-        "published": "2026-12-12T11:45:16Z"
+        "videoId": "r3xHXATWvy8",
+        "title": "트럼프 \"푸틴, G20 정상회의 화상 참석\"…마지막날 시진핑과 만찬 [MBN 뉴스센터]",
+        "published": "2026-12-13T10:57:50Z"
       },
       {
-        "videoId": "QZ3dxQlJopI",
-        "title": "\"차량 급발진 했다\" 주장에 경찰 수사…\"급발진 입증은 1%\" [MBN 뉴스센터]",
-        "published": "2026-12-12T11:44:41Z"
+        "videoId": "um8jgFg8Kac",
+        "title": "이 대통령 \"허위 선동은 사회악\"…G20 정상회의 참석차 순방길 올라 [MBN 뉴스센터]",
+        "published": "2026-12-13T10:56:54Z"
       },
       {
-        "videoId": "bmc5OcwRoJU",
-        "title": "우회전 화물트럭에 치여 80대 노인 숨져…외부인이 중학교 난입해 교원 '살해협박'",
-        "published": "2026-12-12T11:41:28Z"
+        "videoId": "peo7oGbmPGs",
+        "title": "한준호 \"피부과·스폰서 등 허위 의혹 책임 물을 것\"…내일 청문보고서 채택 관측 [MBN 뉴스센터]",
+        "published": "2026-12-13T10:51:09Z"
       },
       {
-        "videoId": "fj58o4pSLZg",
-        "title": "금호타이어 1년차 직원 숨져...직장 내 괴롭힘 호소 [MBN 뉴스센터]",
-        "published": "2026-12-12T11:37:45Z"
+        "videoId": "FH2kXJToobo",
+        "title": "[뉴스추적] 조희대 탄핵 치열한 여론전…여는 '설득' 야는 '공감' [MBN 뉴스센터]",
+        "published": "2026-12-13T10:50:09Z"
       }
     ],
     "yt-UCfq4V1DAuaojnr2ryvWNysw": [
       {
-        "videoId": "tkI2TQUgV1w",
-        "title": "올해 종부세 예고편! 내년 역대급 보유세 폭탄에 조세저항, 월세 상향 전망 [김인만 소장]",
-        "published": "2026-12-12T13:30:11Z"
+        "videoId": "X7puW8qylSo",
+        "title": "[🔴이슈를 켜라] [LIVE] [속보] 한동훈 \"탄핵, 누구말 맞는지 토론하자…용기 없으면 찌그려져\" / 채널A",
+        "published": "2026-12-13T02:23:19Z"
       },
       {
-        "videoId": "RvOvCqURLXs",
-        "title": "[🔴이슈를 켜라] [LIVE] 여권서 \"한준호 탓 13만 경찰 중 경장·경사 6만표 날아갔다\" / 채널A",
-        "published": "2026-12-12T06:33:17Z"
+        "videoId": "aFVY79CWF5U",
+        "title": "[LIVE] [다시보기] 서울대 총학 시국선언…“민주주의 근간 흔든다” / 채널A",
+        "published": "2026-12-13T02:24:38Z"
       },
       {
-        "videoId": "Z5FigtLT6R0",
-        "title": "[🔴이슈를 켜라] [LIVE] 정청래 “민주당 뭔가 잘못돼… 바꿔야 한다\" / 채널A",
-        "published": "2026-12-12T06:37:53Z"
+        "videoId": "WMf1j3SJla8",
+        "title": "[🔴이슈를 켜라] [LIVE] [속보] 고려대학교 게시판 시국선언문 다 떨어졌다 / 채널A",
+        "published": "2026-12-13T02:22:59Z"
       },
       {
-        "videoId": "-e9raXTc1gE",
-        "title": "[🔴이슈를 켜라] [LIVE] 사우디, 후티 대학 공습… 빈살만 G20도 불참/ 채널A",
-        "published": "2026-12-12T12:22:36Z"
+        "videoId": "GgRbmA9sIP8",
+        "title": "[🔴이슈를 켜라] [LIVE] [속보] 한준호 \"스폰서, 유흥업소 동영상 등 의혹 사실무근…책임 물을 것\"/ 채널A",
+        "published": "2026-12-13T02:23:09Z"
       },
       {
-        "videoId": "SmVJ0ApRFkM",
-        "title": "[🔴이슈를 켜라] [LIVE] 日, 홋카이도에 미사일 전격 배치… 러시아 \"절대 용납 못해\" 반발/ 채널A",
-        "published": "2026-12-12T12:22:27Z"
+        "videoId": "xXQ5pfsO96g",
+        "title": "[🔴이슈를 켜라] [LIVE] [속보] 조희대 탄핵에 대학가 시국선언이어 거리로 나서나  / 채널A",
+        "published": "2026-12-13T12:29:21Z"
       },
       {
-        "videoId": "1FKJVoVee2c",
-        "title": "[LIVE] [다시보기] 국민의힘 “탄핵 내란”…민주당 “계엄 사과부터” / 채널A",
-        "published": "2026-12-12T06:39:48Z"
+        "videoId": "HtbxquGGlJ8",
+        "title": "[🔴이슈를 켜라] [LIVE] [속보] 경기 고등학생들 조희대 탄핵에 시국선언 \"더 이상 침묵 않을 것\" / 채널A",
+        "published": "2026-12-13T12:14:45Z"
       },
       {
-        "videoId": "p9klcB0pDGU",
-        "title": "[🔴이슈를 켜라] [LIVE] 버스 공격에 군인 등 25명 사망… 두 눈·두 손 잃은 병사도 / 채널A",
-        "published": "2026-12-12T06:36:57Z"
+        "videoId": "78o6FKoRGHU",
+        "title": "[🔴이슈를 켜라] [LIVE] [속보] 서울대학교 총학생회 조희대 탄핵에 시국선언 발표 / 채널A",
+        "published": "2026-12-13T12:14:24Z"
       },
       {
-        "videoId": "jrGwJLi4tLw",
-        "title": "[🔴라이브를 켜라] [LIVE] 2026 서울 윈터 페스티벌 현장 생중계… 이 시각 광화문/ 채널A",
-        "published": "2026-12-12T11:52:29Z"
+        "videoId": "rFrqLABsTMQ",
+        "title": "삐걱이는 한미 동맹이 \"명백히 한국군 문제\"라고? [월드꽉]",
+        "published": "2026-12-13T12:00:31Z"
       },
       {
-        "videoId": "6oxdePPSl-A",
-        "title": "[🔴이슈를 켜라] [LIVE] SKY 포함 15개 대학 대표 “조희대 탄핵 규탄, 전국 차원 공동행동 계획”/ 채널A",
-        "published": "2026-12-12T11:50:30Z"
+        "videoId": "q58nXNtBxIE",
+        "title": "[🔴이슈를 켜라] [LIVE] [속보] 고려대 게시판 게시물 다 떨어졌다…고려대 현재상황 / 채널A",
+        "published": "2026-12-13T11:53:06Z"
       },
       {
-        "videoId": "bQQD9I35VTE",
-        "title": "[🔴이슈를 켜라] [LIVE] 민주당, 대학가 시국선언에 반론 제기… \"탄핵소추 취지에 부합 안 해\" / 채널A",
-        "published": "2026-12-12T11:35:03Z"
+        "videoId": "v6VHMCyRgYQ",
+        "title": "[🔴이슈를 켜라] [LIVE] [속보] 한준호 \"스폰서, 유흥업소 동영상 등 사실무근…책임 물을 것\" / 채널A",
+        "published": "2026-12-13T11:36:51Z"
       },
       {
-        "videoId": "nkmu0Tr8Tus",
-        "title": "[김종석의 주말LIVE] ‘조희대 탄핵’ 후폭풍…재판관들은 전원 회의 소집, 대학생·고등학생들은 잇따라 ‘시국선언’",
-        "published": "2026-12-12T11:33:39Z"
+        "videoId": "0ZRo1a1SR8o",
+        "title": "[🔴이슈를 켜라] [LIVE] [속보] 청와대 \"대변인실, 한준호와 문자한 적 없어\" / 채널A",
+        "published": "2026-12-13T11:28:02Z"
       },
       {
-        "videoId": "z2RuIJ-wKFk",
-        "title": "[다시보기] 국민의힘 “탄핵 내란”…민주당 “계엄 사과부터” | 2026년 12월 12일 뉴스A",
-        "published": "2026-12-12T11:14:16Z"
+        "videoId": "sQcjkBrxT-4",
+        "title": "[다시보기] 서울대 총학 시국선언…“민주주의 근간 흔든다” | 2026년 12월 13일 뉴스A",
+        "published": "2026-12-13T11:09:27Z"
       },
       {
-        "videoId": "NLjt5bMxjKg",
-        "title": "[뉴스A다!] 주애 앞서 소주 한 잔 쇼핑몰 간 세 가족 / 채널A / 뉴스A",
-        "published": "2026-12-12T10:40:43Z"
+        "videoId": "EWVT2MZ8PW8",
+        "title": "“로또는커녕”…강남 재건축 ‘찬바람’/ 채널A / 뉴스A",
+        "published": "2026-12-13T10:54:11Z"
       },
       {
-        "videoId": "IrQsVpKNb0c",
-        "title": "[뉴스A다!] 장외,피켓,서명… \"독재서막\" vs \"사과부터\" / 채널A / 뉴스A",
-        "published": "2026-12-12T10:40:28Z"
+        "videoId": "qecdC5wZ1W8",
+        "title": "[뉴스A다!] 서울대도 시국선언 여야 여론전 충돌 / 채널A / 뉴스A",
+        "published": "2026-12-13T10:35:45Z"
       },
       {
-        "videoId": "wMLt9ZKeRyw",
-        "title": "도심서 즐기는 겨울 페스티벌 / 채널A / 뉴스A",
-        "published": "2026-12-12T10:29:17Z"
+        "videoId": "ZKSGAKGy1oI",
+        "title": "[뉴스A다!] “스폰서 허위” 정면돌파 야 “국민에 협박” / 채널A / 뉴스A",
+        "published": "2026-12-13T10:35:43Z"
       }
     ],
     "yt-UCWlV3Lz_55UaX4JsMj-z__Q": [
       {
-        "videoId": "0CVJkzFj10M",
-        "title": "[🔴 속보] 전국법관대표회의, 21일 다시 열린다···'대법원장 탄핵 유감' 표명 논의 [이슈PLAY]",
-        "published": "2026-12-12T17:22:52Z"
+        "videoId": "0xb82yQCmKs",
+        "title": "[TV CHOSUN LIVE] 12월 13일 (일) #뉴스7 - '조희대 탄핵 반대' 거리로",
+        "published": "2026-12-13T11:51:27Z"
       },
       {
-        "videoId": "XI8XvEm6E9U",
-        "title": "[🔴 속보] 대구과학고 \"권위가 진리 결정 안 해\"···조희대 탄핵 첫 고교 시국선언 [이슈PLAY]",
-        "published": "2026-12-12T17:15:04Z"
+        "videoId": "4v4GJ1Ms0Mw",
+        "title": "콜드체인 기술부터 '옐로우북'까지…캄보디아 보건 성장 기여하는 한국 [뉴스7]",
+        "published": "2026-12-13T10:58:22Z"
       },
       {
-        "videoId": "4Mf05UKFiSs",
-        "title": "[🔴 속보] 전국 15개 대학교 '조희대 탄핵' 반대 공동행동 돌입 [이슈PLAY]",
-        "published": "2026-12-12T16:25:57Z"
+        "videoId": "sOuqSy2BqXE",
+        "title": "[날씨] 내일 오전까지 비…강원 산지 40㎝ 이상 폭설 [뉴스7]",
+        "published": "2026-12-13T10:58:15Z"
       },
       {
-        "videoId": "6GcNoT4VzUM",
-        "title": "[🔴 속보] \"형님, 한준호입니다\" 사과 문자도 논란···국힘 \"자리 구걸, 지명 철회하라\" [이슈PLAY]",
-        "published": "2026-12-12T16:23:43Z"
+        "videoId": "6fzEdEPCkSY",
+        "title": "'1700여명 사상' 잿더미 된 세르비아 마을…\"러 파괴공작 의심\" [뉴스7]",
+        "published": "2026-12-13T10:56:25Z"
       },
       {
-        "videoId": "gCV6mlP__-I",
-        "title": "[🔴 속보] \"임명 땐 李 지지율 '2'자 추락\"···범여권, 한준호 사퇴 목소리 커져 [이슈PLAY]",
-        "published": "2026-12-12T16:19:38Z"
+        "videoId": "RLAr3VQ2VOg",
+        "title": "중남미에 갱단 전용 초대형 교도소 잇따라…고문 ·굶주림 의혹도 [뉴스7]",
+        "published": "2026-12-13T10:56:20Z"
       },
       {
-        "videoId": "Zt1oF6fAlqk",
-        "title": "[TV CHOSUN LIVE] 12월 12일 (토) #뉴스7 - 고교 SNS도 ‘조희대 탄핵’ 비판",
-        "published": "2026-12-12T11:47:08Z"
+        "videoId": "uM9yBJC7qa0",
+        "title": "일자리 1,800만 개 사라진다는데 부양까지…2030 'AI 우울증' [뉴스7]",
+        "published": "2026-12-13T10:53:22Z"
       },
       {
-        "videoId": "hTS5BUark2Y",
-        "title": "[🔴이슈PICK] 러시아 수도까지 사정권…푸틴의 미사일 위협에 프랑스 초강경 대응 / 뉴스낵",
-        "published": "2026-12-12T11:07:49Z"
+        "videoId": "mMCfrDgabjc",
+        "title": "'뷰티 큰 손' 올리브영·무신사 '밥그릇 싸움'…납품업체만 '속앓이' [포커스] [뉴스7]",
+        "published": "2026-12-13T10:49:26Z"
       },
       {
-        "videoId": "UDASoBgYWj8",
-        "title": "[날씨] 일요일 남부·제주 비…강원 산지 30㎝ 이상 폭설 [뉴스7]",
-        "published": "2026-12-12T10:56:59Z"
+        "videoId": "gvO3Aqux13s",
+        "title": "'샤인머스캣' 지고 '코코볼' 뜬다…K-포도의 변신은 '무죄' [트렌드 '요즘'] [뉴스7]",
+        "published": "2026-12-13T10:47:52Z"
       },
       {
-        "videoId": "muYp_ofMP0A",
-        "title": "끝이 아닌 가슴 조이는 통증…심근경색 재발, 10년 새 90% 증가 [100세 처방전] [뉴스7]",
-        "published": "2026-12-12T10:55:31Z"
+        "videoId": "fQLUz2Lg7lc",
+        "title": "\"4마리 1000원 성지 찾아요\"…붕어빵 지도 앱까지 등장 [뉴스7]",
+        "published": "2026-12-13T10:46:18Z"
       },
       {
-        "videoId": "j16VLaV7ews",
-        "title": "통곡의 벽 찾은 이스라엘 새 총리…가자 평화 첩첩산중 [뉴스7]",
-        "published": "2026-12-12T10:54:38Z"
+        "videoId": "7LkijCodMRs",
+        "title": "\"사람을 죽였다\" 술취해 거짓 신고…잡고보니 50대 지명수배자 [뉴스7]",
+        "published": "2026-12-13T10:45:12Z"
       },
       {
-        "videoId": "c2AUZUhRZaI",
-        "title": "지도 밖 수상마을까지 닿은 무료백신…한국, 연 천만 달러 원조 [뉴스7]",
-        "published": "2026-12-12T10:54:32Z"
+        "videoId": "L9xGlS82P0Q",
+        "title": "\"반말하고 무시해서\" 술자리서 흉기 휘두른 50대…여성 2명 사망·1명 중상 [뉴스7]",
+        "published": "2026-12-13T10:43:10Z"
       },
       {
-        "videoId": "vzyYimIcTp8",
-        "title": "한번 충전에 1468㎞…수소차, 성능은 '쭉쭉' 인프라는 '제자리' [뉴스7]",
-        "published": "2026-12-12T10:51:39Z"
+        "videoId": "HxEsyXOHc94",
+        "title": "서울 전셋값 96주째 고공행진…내년 '전세대란' 예고 이유는? [따져보니] [뉴스7]",
+        "published": "2026-12-13T10:36:46Z"
       },
       {
-        "videoId": "nKmwm5AUGFY",
-        "title": "넷플릭스, 5조원 들여 월드컵 중계권까지 샀다…'유료화 논란' [뉴스7]",
-        "published": "2026-12-12T10:50:11Z"
+        "videoId": "DG1l4dYsaoQ",
+        "title": "李 \"부동산 투기이익 이상 환수\"…전담기구에 옥상옥·위헌 논란 [뉴스7]",
+        "published": "2026-12-13T10:35:29Z"
       },
       {
-        "videoId": "LLl9i3TpLg0",
-        "title": "풀무원 이용자 57만명 개인정보 유출…'공동현관 비번'까지 털려 [뉴스7]",
-        "published": "2026-12-12T10:49:24Z"
-      },
-      {
-        "videoId": "YG0JpliXOCM",
-        "title": "중소 금융업체, 두달새 해킹으로 60억 털려…\"IPO 앞둔 기업들만 노려\" [뉴스7]",
-        "published": "2026-12-12T10:48:49Z"
+        "videoId": "l4l6GAT0-ZQ",
+        "title": "시국 선언에 ‘한준호 논란’까지…'2030 분노'에 기름 부은 與 [뉴스더] [뉴스7]",
+        "published": "2026-12-13T10:25:51Z"
       }
     ],
     "yt-UCL-WOj1FxKR8Hlzg5tvnWKg": [
@@ -749,6 +749,31 @@
     ],
     "yt-UCF8AeLlUbEpKju6v1H6p8Eg": [
       {
+        "videoId": "VGpl3AwL3dU",
+        "title": "[LIVE] 美 데이터센터 공사 잇따라 중단…AI 자금난과 반도체 '검은 금요일' 다음주 국내 시장 괜찮을까? #데이터센터 #ai #반도체",
+        "published": "2026-12-13T06:54:22Z"
+      },
+      {
+        "videoId": "G4lYSVakvGE",
+        "title": "[LIVE] 한국정보통신 급등 전 3가지 신호｜검색기 STUDY 13편｜김준영 투자 제1법칙 #애플 #애플카 #전자결제",
+        "published": "2026-12-13T09:55:14Z"
+      },
+      {
+        "videoId": "O_K48Enjubs",
+        "title": "겨울철 잦은 소변, 전립선 문제일까? 배뇨장애 원인부터 비수술 한방치료까지! [건강매거진]",
+        "published": "2026-12-13T01:00:12Z"
+      },
+      {
+        "videoId": "3wS3yXQAB-8",
+        "title": "다음주 시장 흔들 변수는 '이것'",
+        "published": "2026-12-12T22:30:30Z"
+      },
+      {
+        "videoId": "NB-fYNWc7Iw",
+        "title": "다음주 오라클 실적, 시장 한번 더 흔들 수 있다 | 박석현 우리은행 WM그룹 부부장｜위클리뷰",
+        "published": "2026-12-12T22:00:03Z"
+      },
+      {
         "videoId": "p4lj2qcFXa4",
         "title": "반복되는 무릎 통증, 닳아버린 연골도 재생될까? 줄기세포 치료와 무릎 관리법 | 정석병원 정승희 원장 [몸쓸이야기]",
         "published": "2026-12-12T10:00:35Z"
@@ -797,31 +822,6 @@
         "videoId": "wobwUStsoTI",
         "title": "반도체 이익은 늘었는데 시장은 지속성을 의심한다ㅣ김영익·허재환ㅣ경제전쟁꾼",
         "published": "2026-12-12T05:52:06Z"
-      },
-      {
-        "videoId": "RtA8yX95MxQ",
-        "title": "빅테크가 투자를 줄인다면?ㅣ김영익·허재환ㅣ경제전쟁꾼",
-        "published": "2026-12-12T05:50:16Z"
-      },
-      {
-        "videoId": "A4NlTRJwJWI",
-        "title": "AI 반도체주가 꺾인 건 수요가 아닌 돈줄 때문?ㅣ김영익·허재환ㅣ경제전쟁꾼",
-        "published": "2026-12-12T05:48:54Z"
-      },
-      {
-        "videoId": "0FCuXDzoxkI",
-        "title": "美 은행주 급락 시장 돈줄에 켜진 빨간불ㅣ김영익·허재환ㅣ경제전쟁꾼",
-        "published": "2026-12-12T05:48:06Z"
-      },
-      {
-        "videoId": "H1M1zhmOYZU",
-        "title": "美 국채금리가 5%를 넘으면 AI 주가는 버틸 수 있나ㅣ김영익·허재환ㅣ경제전쟁꾼",
-        "published": "2026-12-12T05:46:53Z"
-      },
-      {
-        "videoId": "oPR7SqKbcmc",
-        "title": "반갑지 않은 금리 하락 AI 흔들리는 신호ㅣ김영익·허재환ㅣ경제전쟁꾼",
-        "published": "2026-12-12T05:44:33Z"
       }
     ],
     "yt-UCzznO4xSV8BKnUBPyswtCUw": [
@@ -903,6 +903,16 @@
     ],
     "yt-UCbMjg2EvXs_RUGW-KrdM3pw": [
       {
+        "videoId": "9RKlOvLB8Ys",
+        "title": "이재명 '빚 탕감' 정책에 격론…\"누가 빚지라 했나\" vs \"숨은 쉬게 해줘야\" | 집중진단 | 경제현장 오늘",
+        "published": "2026-12-13T06:43:57Z"
+      },
+      {
+        "videoId": "HhuQ56-81cI",
+        "title": "코스피 5,500~5,700 가능? 12월만 버티면 1월 ‘이것’ 온다 #코스피 #국내증시 #증시전망 #외국인수급 #반도체 #삼성전자 #SK하이닉스 #조선주 #방산주 #투자전략",
+        "published": "2026-12-13T04:00:36Z"
+      },
+      {
         "videoId": "RQ0QT_oG6ww",
         "title": "뉴스 뜨자마자 던지는 알고리즘 장세 ! 개인이 살려면 '이 전략'으로 바꿔야 합니다 ?! #강승희 #머니쇼",
         "published": "2026-12-12T01:00:00Z"
@@ -951,16 +961,6 @@
         "videoId": "uMOkyS0gBDk",
         "title": "[애프터마켓 브리핑] '검은 금요일' 삼전·닉스 5~8%대 급락",
         "published": "2026-12-11T09:00:29Z"
-      },
-      {
-        "videoId": "qJjl87JT6iE",
-        "title": "2026년 12월 11일 (금) 오늘 경제 안녕하십니까? 다시보기",
-        "published": "2026-12-11T09:00:16Z"
-      },
-      {
-        "videoId": "qpnM6RxQQAw",
-        "title": "[투자의 날 (刃)] N번째 블랙 프라이데이",
-        "published": "2026-12-11T09:00:03Z"
       }
     ],
     "yt-UCeLPm9yH_a_QH8n6445G-Ow": [
@@ -1042,6 +1042,26 @@
     ],
     "yt-UCe52oeb7Xv_KaJsEzcKXJJg": [
       {
+        "videoId": "fV8V2wq2FiA",
+        "title": "[#복가스테이지풀캠] #캡틴로봇🤖의 복면 데뷔쇼! 🎵잠시만 안녕🎵 | 현장 직캠 | MBC261213방송 #복면가왕",
+        "published": "2026-12-13T11:03:06Z"
+      },
+      {
+        "videoId": "_RWsphbDyzw",
+        "title": "[#복가스테이지풀캠] #왕십리민화호랑이🐯의 복면 데뷔쇼! 🎵안동역에서🎵 | 현장 직캠 | MBC261213방송 #복면가왕",
+        "published": "2026-12-13T11:02:54Z"
+      },
+      {
+        "videoId": "qmaFWWnggxA",
+        "title": "[#복가스테이지풀캠] #퀸갤럭시🪐의 복면 데뷔쇼! 🎵영원히 영원히🎵 | 현장 직캠 | MBC261213방송 #복면가왕",
+        "published": "2026-12-13T11:02:41Z"
+      },
+      {
+        "videoId": "20lBEVMx50c",
+        "title": "[#복가스테이지풀캠] #하와이안삽살개🐶의 복면 데뷔쇼! 🎵누구 없소🎵 | 현장 직캠 | MBC261213방송 #복면가왕",
+        "published": "2026-12-13T11:02:31Z"
+      },
+      {
         "videoId": "sJmT4Yzs3Sw",
         "title": "[#음중풀캠] tripleS Aura (트리플에스 아우라) – Dream Drip FullCam | 쇼! 음악중심 | MBC261212",
         "published": "2026-12-12T07:46:32Z"
@@ -1095,26 +1115,6 @@
         "videoId": "9wiOO1UlvgA",
         "title": "AtHeart (앳하트) - Say It | Show! MusicCore | MBC261212방송",
         "published": "2026-12-12T07:27:36Z"
-      },
-      {
-        "videoId": "K8ImFXEE8JY",
-        "title": "A2O MAY (에이투오 메이) - BAD HABITS TONITE | Show! MusicCore | MBC261212방송",
-        "published": "2026-12-12T07:22:16Z"
-      },
-      {
-        "videoId": "s2xSHp4wICQ",
-        "title": "Keyveatz (키비츠) - HAH! | Show! MusicCore | MBC261212방송",
-        "published": "2026-12-12T07:16:58Z"
-      },
-      {
-        "videoId": "-qNGTfYy8MU",
-        "title": "Keyveatz (키비츠) - A1ㄱ | Show! MusicCore | MBC261212방송",
-        "published": "2026-12-12T07:16:47Z"
-      },
-      {
-        "videoId": "J6-jhNHsFls",
-        "title": "Big Ocean (빅오션) - Make a wish (촛불하나) | Show! MusicCore | MBC261212방송",
-        "published": "2026-12-12T07:13:36Z"
       }
     ],
     "yt-UCS_hnpJLQTvBkqALgapi_4g": [
@@ -1310,6 +1310,11 @@
     ],
     "yt-UCB9e3pof1o83aa0kkaoeJGA": [
       {
+        "videoId": "LngSIIBtOMQ",
+        "title": "[it's Live] COMING UP NEXT 💑 #BESTie #잇츠라이브",
+        "published": "2026-12-13T11:00:36Z"
+      },
+      {
         "videoId": "P6frQZPGQsY",
         "title": "두리둥🙈둥🙉🪈둥그대~ 당실🌊 | it's Live #최은해밴드 #잇츠라이브",
         "published": "2026-12-11T08:07:25Z"
@@ -1378,14 +1383,19 @@
         "videoId": "ev1kuKt6Ed8",
         "title": "[it's Live] COMING UP NEXT 🙅‍♂️ #방구석프로뮤즈 #소란 #잇츠라이브",
         "published": "2026-12-09T11:01:03Z"
-      },
-      {
-        "videoId": "SZ6QV3WktoU",
-        "title": "[it's Live] COMING UP NEXT 🍚 #방구석프로뮤즈 #잇츠라이브",
-        "published": "2026-12-09T11:00:26Z"
       }
     ],
     "yt-UCweOkPb1wVVH0Q0Tlj4a5Pw": [
+      {
+        "videoId": "KMaVoVrHubw",
+        "title": "[Teaser] HanChaeMin(한채민) _ Nightday",
+        "published": "2026-12-13T03:00:23Z"
+      },
+      {
+        "videoId": "3fTdjIDnzuk",
+        "title": "[MV] DUPAMO(듀파모) _ DUPAMO Merry Christmas Carol(듀파모 메리 크리스마스 캐롤)",
+        "published": "2026-12-13T03:00:22Z"
+      },
       {
         "videoId": "aN1Ly1-TSYk",
         "title": "[MV] YABBI(야삐) _ My Dog",
@@ -1450,19 +1460,19 @@
         "videoId": "6Sjy3EGJt9Q",
         "title": "[COMEBACK LINE-UP] ✨12월 컴백 라인업✨| December – Part 2",
         "published": "2026-12-07T03:00:36Z"
-      },
-      {
-        "videoId": "rd7LkoFYouk",
-        "title": "[MV] J_ust(그_냥) _ At Last, Love(비로소 사랑)",
-        "published": "2026-12-04T09:00:29Z"
-      },
-      {
-        "videoId": "6hDHIKm0FQE",
-        "title": "[MV] KIM JONGHYEON(김종현) _ Happiness Score(행복지수)",
-        "published": "2026-12-04T09:00:28Z"
       }
     ],
     "yt-UCmZ19AIj_wcpwRcqG7p9L8g": [
+      {
+        "videoId": "Orhss7FLHe4",
+        "title": "이범학(Lee Bumhak) - 세월이 가면 [콘서트7080] | KBS 2009.09.27 방송",
+        "published": "2026-12-13T00:00:26Z"
+      },
+      {
+        "videoId": "TF4uCjTk4Eg",
+        "title": "이범학(Lee Bumhak) - 이별 아닌 이별 [콘서트7080] | KBS 2009.09.27 방송",
+        "published": "2026-12-13T00:00:00Z"
+      },
       {
         "videoId": "ROnypKpeiFg",
         "title": "[#again_playlist] 컨츄리 꼬꼬 무대모음집 | KBS 방송",
@@ -1482,96 +1492,91 @@
         "videoId": "OuFQAH_qs5c",
         "title": "[#again_playlist] SM Music Performance 💥 광야로 걸어가기 전 필수로 들어야 하는 smp 노래 모음 👩‍🎤💕 | KBS 방송",
         "published": "2026-12-11T12:00:09Z"
-      },
-      {
-        "videoId": "FQQaZO1h39Q",
-        "title": "가수 김희선(Kim Heesun) - 모래 위에 적어본 이름 [노영심의 작은 음악회] | KBS 19920912 방송",
-        "published": "2026-12-11T00:00:14Z"
-      },
-      {
-        "videoId": "uDUh6yBJwsk",
-        "title": "정수라(Jung Soora) - 도시의 거리 [가요톱10] | KBS 19851228 방송",
-        "published": "2026-12-10T13:00:17Z"
       }
     ],
     "yt-UCR5cyf8hncN_AaQPfmvmlgA": [
       {
-        "videoId": "YBs8mKuRLPw",
-        "title": "[직캠] 나태주X성리 - 비에 스친 날들 | [불후의 명곡2 전설을 노래하다] | KBS 261212방송",
-        "published": "2026-12-12T12:10:28Z"
+        "videoId": "hI5G0SzTma8",
+        "title": "[현장앵콜] 부활 - 비와 당신의 이야기 (261213 미방분) [열린 음악회/Open Concert] | KBS 방송",
+        "published": "2026-12-13T10:23:34Z"
       },
       {
-        "videoId": "6R1cUMVsygY",
-        "title": "[직캠] 하루X 박민수 - 내 하나의 사람은 가고 [불후의 명곡2 전설을 노래하다] | KBS 261212방송",
-        "published": "2026-12-12T12:05:20Z"
+        "videoId": "P0HXMHZAA7A",
+        "title": "부활 - Never Ending Story [열린 음악회/Open Concert] | KBS 261213 방송",
+        "published": "2026-12-13T10:18:21Z"
       },
       {
-        "videoId": "3qdPBNUD9k0",
-        "title": "[직캠] 박민수X하루 - 내 하나의 사람은 가고 [불후의 명곡2 전설을 노래하다] | KBS 261212방송",
-        "published": "2026-12-12T12:00:16Z"
+        "videoId": "UWNQeDSp-j4",
+        "title": "부활 - Lonely Night [열린 음악회/Open Concert] | KBS 261213 방송",
+        "published": "2026-12-13T10:15:37Z"
       },
       {
-        "videoId": "3vv4DaG4cxs",
-        "title": "[직캠]  이창민 - 기장 갈매기  [불후의 명곡2 전설을 노래하다] | KBS 261212방송",
-        "published": "2026-12-12T11:55:38Z"
+        "videoId": "xRB584r1zCM",
+        "title": "부활 - 사랑할수록 [열린 음악회/Open Concert] | KBS 261213 방송",
+        "published": "2026-12-13T10:11:45Z"
       },
       {
-        "videoId": "wL1VNav_7D4",
-        "title": "[직캠] 최진희 - 동백 아가씨 [불후의 명곡2 전설을 노래하다] | KBS 261212방송",
-        "published": "2026-12-12T11:50:09Z"
+        "videoId": "ffwbIfcj2dQ",
+        "title": "남우현 - DEVIL [열린 음악회/Open Concert] | KBS 261213 방송",
+        "published": "2026-12-13T10:06:03Z"
       },
       {
-        "videoId": "jGHz-kcuiS0",
-        "title": "[직캠] 신성 - 모란동백  [불후의 명곡2 전설을 노래하다] | KBS 261212방송",
-        "published": "2026-12-12T11:45:07Z"
+        "videoId": "FERaIdJd1jg",
+        "title": "남우현 - 미래에서 [열린 음악회/Open Concert] | KBS 261213 방송",
+        "published": "2026-12-13T10:02:45Z"
       },
       {
-        "videoId": "ZRjJ-iMyLwM",
-        "title": "[직캠] 이수연X태진아 - 가버린 사랑  [불후의 명곡2 전설을 노래하다] | KBS 261212방송",
-        "published": "2026-12-12T11:40:04Z"
+        "videoId": "GhxbtMpzVpM",
+        "title": "공민지 - I Dont Care (Reggae Mix Ver.) [열린 음악회/Open Concert] | KBS 261213 방송",
+        "published": "2026-12-13T09:57:12Z"
       },
       {
-        "videoId": "RGW6idPyEZw",
-        "title": "[인터뷰] 불후의 명곡 784회 ＜여의도 챔피언스 2부＞ 우승자 ⭐나태주X성리⭐ [불후의 명곡2 전설을 노래하다/Immortal Songs 2] | KBS 방송",
-        "published": "2026-12-12T11:25:11Z"
+        "videoId": "0iBZKrERmoI",
+        "title": "공민지 - Calling [열린 음악회/Open Concert] | KBS 261213 방송",
+        "published": "2026-12-13T09:54:03Z"
       },
       {
-        "videoId": "BXsIxDCc4zQ",
-        "title": "［예고］천상의 목소리, 불후를 물들이다 🌟소프라노 조수미 1부🌟 [불후의 명곡2 전설을 노래하다/Immortal Songs 2] | KBS 261212 방송",
-        "published": "2026-12-12T11:23:26Z"
+        "videoId": "AUa3mtg-BvA",
+        "title": "KEYVITUP - NAGARI [열린 음악회/Open Concert] | KBS 261213 방송",
+        "published": "2026-12-13T09:53:54Z"
       },
       {
-        "videoId": "eLt6fccdUHA",
-        "title": "많이 건방져진 동생 성리?💦 발이 안 보이는(?) 나태주X성리의 무대💖 [불후의 명곡2 전설을 노래하다/Immortal Songs 2] | KBS 261212 방송",
-        "published": "2026-12-12T11:20:30Z"
+        "videoId": "ddJ_AK0B8FU",
+        "title": "Dragon Pony(드래곤포니) - I Was Born To Love You [열린 음악회/Open Concert] | KBS 261213 방송",
+        "published": "2026-12-13T09:45:06Z"
       },
       {
-        "videoId": "MX-lanfCw_4",
-        "title": "나태주X성리 [비에 스친 날들]",
-        "published": "2026-12-12T11:15:00Z"
+        "videoId": "xkdHJftCVbM",
+        "title": "Dragon Pony(드래곤포니) - Calling back [열린 음악회/Open Concert] | KBS 261213 방송",
+        "published": "2026-12-13T09:42:28Z"
       },
       {
-        "videoId": "KTrMQ9x7Zzg",
-        "title": "나태주X성리 - 비에 스친 날들 [불후의 명곡2 전설을 노래하다/Immortal Songs 2] | KBS 261212 방송",
-        "published": "2026-12-12T11:14:39Z"
+        "videoId": "ARjsssdigCo",
+        "title": "김태연 - 만리향 [열린 음악회/Open Concert] | KBS 261213 방송",
+        "published": "2026-12-13T09:35:46Z"
       },
       {
-        "videoId": "LP6p2I-mN28",
-        "title": "박민수X하루 [내 하나의 사랑은 가고]",
-        "published": "2026-12-12T11:12:37Z"
+        "videoId": "bwXGGvTKlFA",
+        "title": "이수연 - 사랑의 별빛 [열린 음악회/Open Concert] | KBS 261213 방송",
+        "published": "2026-12-13T09:31:12Z"
       },
       {
-        "videoId": "g9PAGPf8WGA",
-        "title": "이창민 [기장 갈매기]",
-        "published": "2026-12-12T11:09:35Z"
+        "videoId": "V0JgQjrEieU",
+        "title": "김태연+이수연 - Pretty Girl [열린 음악회/Open Concert] | KBS 261213 방송",
+        "published": "2026-12-13T09:26:49Z"
       },
       {
-        "videoId": "VW0qeKt1cIQ",
-        "title": "태진아의 마음을 흔든 박민수X하루의 무대🔥 부담감을 잔뜩 안은 다음 순서💦 [불후의 명곡2 전설을 노래하다/Immortal Songs 2] | KBS 261212 방송",
-        "published": "2026-12-12T11:09:20Z"
+        "videoId": "tCztsXSYEf8",
+        "title": "초대가수 박지현 씨의 녹아버려요 [전국 노래자랑/Korea Sings] | KBS 261213 방송",
+        "published": "2026-12-13T08:33:20Z"
       }
     ],
     "yt-UC33yEDM8q3N8BeMpZMdP66Q": [
+      {
+        "videoId": "ewS-mbIIzxA",
+        "title": "[스페셜] 삼촌밖에 모르던 유진이가 달라졌다?!💔 박지현만 찾는 오유진에게 서운함 폭발한 진해성😂 #트롯라디오 #TVCHOSUNMUSIC (TV CHOSUN 261127 방송 외)",
+        "published": "2026-12-13T09:00:05Z"
+      },
       {
         "videoId": "w9Kjp77yQSs",
         "title": "𝗩𝗢𝗜𝗖𝗘 𝗠𝗜𝗫🎚️ | 흥도 꺾기도 찰떡인 조합👍 이찬원&홍지윤이 말아주는 '고장난 벽시계'♬ #트롯라디오 #TVCHOSUNMUSIC (TV CHOSUN 210212 방송 외)",
@@ -1616,34 +1621,24 @@
         "videoId": "4Oucrnn-CgI",
         "title": "[클린버전] 염유리 - 그 강을 건너지마오 ❤미스트롯 포유 28화❤ TV CHOSUN 261210 방송",
         "published": "2026-12-11T02:34:43Z"
-      },
-      {
-        "videoId": "aQlTj1tpR8g",
-        "title": "[클린버전] 한다성 - 내 사랑 내 곁에 ❤미스트롯 포유 28화❤ TV CHOSUN 261210 방송",
-        "published": "2026-12-11T02:34:07Z"
-      },
-      {
-        "videoId": "YPIwCAKCUnI",
-        "title": "[클린버전] 허찬미 - 귀로 ❤미스트롯 포유 28화❤ TV CHOSUN 261210 방송",
-        "published": "2026-12-11T02:32:50Z"
-      },
-      {
-        "videoId": "yMvvY62H5zA",
-        "title": "[클린버전] 박지후 - 소금인형 ❤미스트롯 포유 28화❤ TV CHOSUN 261210 방송",
-        "published": "2026-12-11T02:31:23Z"
-      },
-      {
-        "videoId": "zPGBk8G6lJg",
-        "title": "[클린버전] 한경일 - 내 마음 갈 곳을 잃어 ❤미스트롯 포유 28화❤ TV CHOSUN 261210 방송",
-        "published": "2026-12-11T02:28:40Z"
-      },
-      {
-        "videoId": "OC22yDxSh-Y",
-        "title": "[클린버전] 이소나 - 이별 ❤미스트롯 포유 28화❤ TV CHOSUN 261210 방송",
-        "published": "2026-12-11T02:27:24Z"
       }
     ],
     "yt-UCXVfodmlGhUpLREncSjuYAw": [
+      {
+        "videoId": "R8-IHebwb1E",
+        "title": "빵 대접을 해드려도 될까요? ㅎㅎ | KBS 방송",
+        "published": "2026-12-13T03:00:08Z"
+      },
+      {
+        "videoId": "4S1f-pse39o",
+        "title": "지금 우선순위는..! | KBS 방송",
+        "published": "2026-12-13T01:00:34Z"
+      },
+      {
+        "videoId": "2ZunuGDnnTw",
+        "title": "[크큭365] 중3이 매일 짜장면과 치킨을 사준다고 했습니다 형님... 가자! #하류인생 | KBS 방송",
+        "published": "2026-12-13T00:10:42Z"
+      },
       {
         "videoId": "uaJUmV81qfg",
         "title": "결국 한 대 맞음 ㅋㅋㅋ | KBS 방송",
@@ -1703,24 +1698,24 @@
         "videoId": "X1BabxUkHF8",
         "title": "수제자가 발명한 물건의 정체는? ㅋㅋㅋ | KBS 방송",
         "published": "2026-12-09T09:00:19Z"
-      },
-      {
-        "videoId": "N88bowePoIM",
-        "title": "경래 어머니 앞에서 모범생인 척 ㅋㅋㅋ | KBS 방송",
-        "published": "2026-12-08T11:00:04Z"
-      },
-      {
-        "videoId": "axuAu81iw04",
-        "title": "[크큭365] 너 다 보이지? 김대희를 너무 믿었던 김준호ㅋㅋ #하류인생 | KBS 방송",
-        "published": "2026-12-08T10:13:04Z"
-      },
-      {
-        "videoId": "bKuPCvnTxq8",
-        "title": "어때 내 전략 ㅋㅋ | KBS 방송",
-        "published": "2026-12-08T09:00:25Z"
       }
     ],
     "yt-UC271vX3c3kYZsgpz7-zPBoA": [
+      {
+        "videoId": "IoR2Ndw3hXI",
+        "title": "청양고추를 먹은 3명은 대체 누구? | KBS 071104 방송",
+        "published": "2026-12-13T11:00:05Z"
+      },
+      {
+        "videoId": "YURYjMZa8a4",
+        "title": "엑소BTS워너원아스트로세븐틴빅스펜타곤비투비권현빈을 다 좋아하는게 어때서 | KBS 180820 방송",
+        "published": "2026-12-13T07:00:10Z"
+      },
+      {
+        "videoId": "UwrPQCqTid0",
+        "title": "[1박2일 오분런] 나는 암전 사이에 피어난 인어🧜🏻ㅣKBS 방송",
+        "published": "2026-12-13T02:00:16Z"
+      },
       {
         "videoId": "EpMAW3wWcpw",
         "title": "게임도 지고 미션도 지고 잠자리도 없지만.. 일단 먹자🥲 | KBS 110227 방송",
@@ -1780,24 +1775,14 @@
         "videoId": "FaGxFCb95Rw",
         "title": "뽑은 깃발도 다시 봐야 하는 비정한(?) 기상미션 | KBS 110313 방송",
         "published": "2026-12-08T11:00:19Z"
-      },
-      {
-        "videoId": "77REJ-0QOkk",
-        "title": "삼시 세끼 '고기'만 먹는 고기 중독 소녀 | KBS 160314 방송",
-        "published": "2026-12-08T07:00:22Z"
-      },
-      {
-        "videoId": "7GmbTRTGZZs",
-        "title": "[스타골든벨] 잠깐 잊고 있었는데 신동은 댄스 가수였음 | KBS 060211 방송",
-        "published": "2026-12-08T02:12:18Z"
-      },
-      {
-        "videoId": "4iVR-fi9Yx8",
-        "title": "근데 가끔씩 그냥 좀 주시면 안 돼요?;; | KBS 100711 방송",
-        "published": "2026-12-07T11:00:35Z"
       }
     ],
     "yt-UChY4PXxJI0aJYsGT1X6INWA": [
+      {
+        "videoId": "vpfiOhhGoPE",
+        "title": "[#무한도전] \"딴 거 또 없어? '거짓말' 같은 거 해줘!\" 지드래곤 당황시킨 명수의 막무가내 곡 주문ㅋㅋㅋ ‘서해안고속도로 가요제’ | 무도 MBC110611방송",
+        "published": "2026-12-13T08:00:28Z"
+      },
       {
         "videoId": "yoPFuQP1sQQ",
         "title": "[#무한도전] 김치찜+불백+해물탕 무한 흡입🤤 무도 한식 먹방 몰아보기 | 무도 MBC090221방송",
@@ -1867,11 +1852,6 @@
         "videoId": "8dxFcPU_05M",
         "title": "이 정도면 혐관 아니고 애정임 #지뚫킥 #지붕뚫고하이킥",
         "published": "2026-12-08T11:00:10Z"
-      },
-      {
-        "videoId": "8mr9hb2_bJw",
-        "title": "가수 데뷔를 꿈꿨던 양동근에게 벌어진 일 ㅋㅋㅋ #뉴논스톱 #양동근",
-        "published": "2026-12-08T10:30:00Z"
       }
     ],
     "yt-UC3re3ueOE_6VZK85zlEUWFA": [
@@ -1953,82 +1933,87 @@
     ],
     "yt-UC78PMQprrZTbU0IlMDsYZPw": [
       {
-        "videoId": "2khQPYIJEOE",
-        "title": "[예고] 크리스마스를 맞이한 놀토에 선물 같은 대세들이 찾아왔다!🎄 에이티즈 성화X산X우영💝#놀라운토요일 | amazingsaturday EP.447",
-        "published": "2026-12-12T12:09:03Z"
+        "videoId": "pQUjEaF6plw",
+        "title": "\"죽지 못해 사는 거지..\" 모두를 먹먹하게 만든 순제 할머님의 숨겨진 가슴 아픈 사연? #highlight #유료광고포함 #보검매직컬2 EP.3",
+        "published": "2026-12-13T12:18:32Z"
       },
       {
-        "videoId": "dtY_tFvHCK0",
-        "title": "옛날 물건이 낯선 99년생 로몬👶 과연 정답 줍줍에 성공할 수 있을지?🔥 #유료광고포함#놀라운토요일 | amazingsaturday EP.446 | tvN 261212 방송",
-        "published": "2026-12-12T12:02:10Z"
+        "videoId": "Y3GgvcNTQ5E",
+        "title": "미니 결혼식의 감동부터 유쾌한 잡도리 케미까지💕 통영 손님들의 매력에 푹 빠진 보검X상이 ✨ #highlight #유료광고포함 #보검매직컬2 EP.3",
+        "published": "2026-12-13T12:14:36Z"
       },
       {
-        "videoId": "bLb7uFTbXFs",
-        "title": "쇠뽀대? 쇠라드?⛓️ 자나 깨나 '쇠' 생각뿐인 탱구의 못 말리는 쇠 사랑♥️#놀라운토요일 | amazingsaturday EP.446 | tvN 261212 방송",
-        "published": "2026-12-12T11:51:58Z"
+        "videoId": "MH6pXDYazcg",
+        "title": "사회 이상이, 하객 박보검X엄지원! 미용실 앞 깜짝 결혼식💍 따뜻한 새 출발에 감동 폭발🥹 #highlight #유료광고포함 #보검매직컬2 EP.3",
+        "published": "2026-12-13T12:10:22Z"
       },
       {
-        "videoId": "rotydGF4kBE",
-        "title": "\"저 래퍼 아니에요...\"😔 겉모습(?) 때문에 졸지에 래퍼로 오해받은 오존💦#놀라운토요일 | amazingsaturday EP.446 | tvN 261212 방송",
-        "published": "2026-12-12T11:38:05Z"
+        "videoId": "1jGrqdJUQmU",
+        "title": "60대 어촌계장님의 파격 투블록 변신?!💇‍♂️ 보검 원장님의 손길로 완성된 댄디 스타일링✨ #유료광고포함 #보검매직컬2 EP.3 | tvN 261213 방송",
+        "published": "2026-12-13T12:05:33Z"
       },
       {
-        "videoId": "JFjewxvQP_Y",
-        "title": "꺼드럭대다가 정답 놓친 박병은⁉️ 여유 부리다 제대로 놀림받은 박병은의 최후🤣#놀라운토요일 | amazingsaturday EP.446 | tvN 261212 방송",
-        "published": "2026-12-12T11:17:03Z"
+        "videoId": "RIhep2NklXw",
+        "title": "부부싸움 발발?! 센스 있게 중재하는 보검 원장님🤣 오늘도 화기애애한〈보검 매직컬2〉영업 현장! #보검매직컬2 EP.3 | tvN 261213 방송",
+        "published": "2026-12-13T11:55:57Z"
       },
       {
-        "videoId": "dqFu2ivJQj0",
-        "title": "[4화 예고] 벨기에에 도착하자마자 갈라선 그사친즈? 과연 숙소에 먼저 도착할 팀은?!🏃 #그냥사람친구 EP.4",
-        "published": "2026-12-12T05:00:17Z"
+        "videoId": "Gj0E1lTXqKE",
+        "title": "신부를 울린 보검X상이의 서프라이즈🥲 이 순간 만큼은 원장이 아닌 누군가의 소중한 하객 🥳 #유료광고포함 #보검매직컬2 EP.3 | tvN 261213 방송",
+        "published": "2026-12-13T11:40:57Z"
       },
       {
-        "videoId": "isw8uclR2z0",
-        "title": "애정 가득 팬심과 팩트 폭격의 완벽한 조화! 팬심은 찐이지만 선 넘으면 단호한 어머님🤣 | 서울촌놈",
-        "published": "2026-12-12T04:30:19Z"
+        "videoId": "4qyf4WBIMXc",
+        "title": "보검을 뭉클하게 만든 여사님의 사연💦 꿈 대신 가족을 택해야 했던 그 시절 이야기 #유료광고포함 #보검매직컬2 EP.3 | tvN 261213 방송",
+        "published": "2026-12-13T11:13:07Z"
       },
       {
-        "videoId": "U53T0fcJ9c0",
-        "title": "싱크로율 0%? 차 안을 뒤집어 놓은 김준호의 립싱크! 원곡자 이승기까지 빵 터지게 만든 클라이맥스😂 | 서울촌놈",
-        "published": "2026-12-12T04:30:17Z"
+        "videoId": "0TKHYYqSHuo",
+        "title": "귀 호강 부르는 명품 보컬에 얹힌 기상천외한 가사 창작🤣 너무 잘 불러서 더 억울한 반전 열창! | 놀라운목요일",
+        "published": "2026-12-13T07:30:46Z"
       },
       {
-        "videoId": "109U090iJR4",
-        "title": "왕년 실력 뽐내려다 몸이 기억을 거부한 순간💦 옆으로 드러눕는 신기술 선보인 김준호의 대참사🤣 | 서울촌놈",
-        "published": "2026-12-12T04:30:15Z"
+        "videoId": "I-V1KHZwI38",
+        "title": "귀를 의심하게 만든 고음 장인 김장훈의 음 이탈?! 추억으로 돌리기엔 너무 강렬했던 반전 무대🤣 | 놀라운목요일",
+        "published": "2026-12-13T07:30:38Z"
       },
       {
-        "videoId": "m1IiLaGrIYE",
-        "title": "그사친들의 땀 튀기는 레이스 커밍 순💦 #그냥사람친구 EP.3",
-        "published": "2026-12-12T04:05:02Z"
+        "videoId": "-n81ive95dI",
+        "title": "숨소리마저 감각적으로 살아나는 무대 집중력! 눈빛부터 표정까지 빈틈없이 채운 TXT의 초대🔥 | 놀라운목요일",
+        "published": "2026-12-13T07:30:27Z"
       },
       {
-        "videoId": "yBHCrA7Renc",
-        "title": "기차 하차(?)를 건 단판 승부 ㅋㅋ #그냥사람친구 EP.3",
-        "published": "2026-12-12T04:04:19Z"
+        "videoId": "XPeC6aOfWeo",
+        "title": "걸음 속도부터 차원이 다른 톱모델 피지컬의 위엄!👏​ 시작부터 넋 나간 표정으로 쫓아가기 바쁜 멤버들😂 | 더짠내투어",
+        "published": "2026-12-13T07:00:26Z"
       },
       {
-        "videoId": "kpiPVvm1jb0",
-        "title": "사탕으로 인증하는 20년 우정🍬 #그냥사람친구 EP.3",
-        "published": "2026-12-12T04:03:14Z"
+        "videoId": "Jw1He9Bzt0U",
+        "title": "멜론부터 망고까지 당도 꽉 찬 충칭 과일 맛집🥭 쉴 새 없이 들어가는 망고에 추가 주문까지!😋 | 더짠내투어",
+        "published": "2026-12-13T07:00:11Z"
       },
       {
-        "videoId": "X8hxmkcwZ8w",
-        "title": "AI에게만(?) 다정한 박정수 ㅋㅋ #그냥사람친구 EP.3",
-        "published": "2026-12-12T04:02:38Z"
+        "videoId": "8k3RcB6dEJ0",
+        "title": "보기만 해도 이마에 땀 맺히는 본토 마라의 습격🌶️ 맛있는 매운맛에 멈추지 않는 젓가락질!💦 | 더짠내투어",
+        "published": "2026-12-13T07:00:00Z"
       },
       {
-        "videoId": "3-a1TTxiuK4",
-        "title": "방구석 발라더 성황리 마무리🎤 #그냥사람친구 EP.3",
-        "published": "2026-12-12T04:01:37Z"
+        "videoId": "I9C6EE6E4uM",
+        "title": "월클 코칭 앞에서 바짝 긴장한 수강생 이승기😅 자세 하나까지 짚어주는 월클 박세리의 1:1 밀착 레슨⛳ | 서울촌놈",
+        "published": "2026-12-13T04:30:19Z"
       },
       {
-        "videoId": "C5hjwpHU1RQ",
-        "title": "밤바다로 나가기 전 체력 충전 제대로 시켜주는 고퀄리티 코스✨ 한 입 맛보자마자 말없이 끄덕이게 되는 극강의 맛👍 | 바닷길선발대",
-        "published": "2026-12-12T04:00:39Z"
+        "videoId": "7q-EG8nj0G4",
+        "title": "진지한 녹음 분위기 순식간에 무너뜨린 멜로디🎵 정체불명 창법으로 작곡가까지 당황하게 한 김준호🤣 | 서울촌놈",
+        "published": "2026-12-13T04:30:16Z"
       }
     ],
     "yt-UCFL1sCAksD6_7JIZwwHcwjQ": [
+      {
+        "videoId": "K03DCn_jdbY",
+        "title": "[스페셜] 소원 빌고 왔더니 진짜 돈이 들어왔다고?💰 몸도 마음도 새롭게! 신년 맞이 투어🍀 | 톡파원 25시 | JTBC 261209 방송",
+        "published": "2026-12-13T11:43:25Z"
+      },
       {
         "videoId": "V_sIbEquBIQ",
         "title": "[스페셜] 최현석표 ✨김풍식 플레이팅✨ 등장(!) 김풍화된 최현석 모음ㅋㅋ🤣 | 냉장고를 부탁해 | JTBC 261206 방송",
@@ -2102,79 +2087,79 @@
     ],
     "yt-UChpjIaEgwtDZtmWEkzFulSA": [
       {
-        "videoId": "b4gbcRD2pDA",
-        "title": "[10화 예고] 결국 네가 그렇게 탐내던 왕좌에 앉았구나 [문무] | KBS 방송",
-        "published": "2026-12-12T14:05:41Z"
+        "videoId": "8nh9ivb7an0",
+        "title": "［39화 하이라이트] ＂집에 들어가게 해줘＂심이영을 알아본 류승수 [사랑이 온다] | KBS 261213 방송",
+        "published": "2026-12-13T13:01:01Z"
       },
       {
-        "videoId": "XlIaASDQkGI",
-        "title": "[9화 하이라이트] ＂우리는 저 길을 뚫고 간다＂ 이현욱의 계략으로 흔들린 이지훈&김대종 [문무] | KBS 261212 방송",
-        "published": "2026-12-12T14:01:36Z"
+        "videoId": "nC08ima6fr0",
+        "title": "［39화 하이라이트] ＂애 말라가는 건 안 보여?＂윤하빈에 대해 상반된 태도를 보이는 두 엄마 [사랑이 온다] | KBS 261213 방송",
+        "published": "2026-12-13T13:00:48Z"
       },
       {
-        "videoId": "5Em2oe1hLMs",
-        "title": "＂역적은 절대로 왕이 되지 못한다＂ 이지훈 앞을 막아선 이현욱 [문무] | KBS 261212 방송",
-        "published": "2026-12-12T13:56:00Z"
+        "videoId": "9q9ak-4AQrI",
+        "title": "[충격 엔딩] ＂현범이가 한규림 좋아하는 거 아세요?＂하석진에게 전화를 건 최우정 [사랑이 온다] | KBS 261213 방송",
+        "published": "2026-12-13T12:47:27Z"
       },
       {
-        "videoId": "hwlRuhOBW20",
-        "title": "＂더 늦기 전에 움직여야 하네＂ 반란을 준비하는 이지훈 [문무] | KBS 261212 방송",
-        "published": "2026-12-12T13:45:52Z"
+        "videoId": "Tt6hYlrEXzg",
+        "title": "＂조엘이면 어쩔건데＂배정남, 미람, 박유나의 삼자대면?! [사랑이 온다] | KBS 261213 방송",
+        "published": "2026-12-13T12:38:18Z"
       },
       {
-        "videoId": "zBtJprB2n1Q",
-        "title": "＂새로운 전쟁을 준비한다는 겁니까?＂ 장혁의 의도를 알게 된 홍경인 [문무] | KBS 261212 방송",
-        "published": "2026-12-12T13:40:32Z"
+        "videoId": "uJjQyVilcY8",
+        "title": "＂나 인간 말종이야＂진경에게 빨리 정을 떼라는 류승수 [사랑이 온다] | KBS 261213 방송",
+        "published": "2026-12-13T12:35:24Z"
       },
       {
-        "videoId": "qvN2rEW0ow8",
-        "title": "＂욕망은 언제나 사람을 앞서가＂ 신라가 하나가 될 거라 믿는 김강우에게 조언하는 유태웅 [문무] | KBS 261212 방송",
-        "published": "2026-12-12T13:05:42Z"
+        "videoId": "80vZ0rlEuBY",
+        "title": "＂엄마가 응원하고 지켜볼게＂배윤규를 응원하는 윤유선 [사랑이 온다] | KBS 261213 방송",
+        "published": "2026-12-13T12:26:32Z"
       },
       {
-        "videoId": "DHOQCOEFlcw",
-        "title": "＂누구의 이름도 방패 삼지 마라＂ 모든 선택의 몫은 본인이라 말하는 양현민 [문무] | KBS 261212 방송",
-        "published": "2026-12-12T12:50:35Z"
+        "videoId": "hZHhpw-IRtI",
+        "title": "＂얻다 대고 꼬리를 쳐＂최우정과 안희연의 통화를 들은 양대혁 [사랑이 온다] | KBS 261213 방송",
+        "published": "2026-12-13T12:20:23Z"
       },
       {
-        "videoId": "jPtevTS56Eo",
-        "title": "［39회 예고］집에 가자 결아 [사랑이 온다] | KBS 방송",
-        "published": "2026-12-12T12:46:53Z"
+        "videoId": "XzKzmSr4oCg",
+        "title": "＂감사드려요, 어머니＂결혼 후 윤유선을 찾은 배윤규♥정보민 [사랑이 온다] | KBS 261213 방송",
+        "published": "2026-12-13T12:17:13Z"
       },
       {
-        "videoId": "0VBxBXbApWg",
-        "title": "［38화 하이라이트] ＂엄마가 경찰에 잡혀갈까 봐요＂윤하빈이 친부모 집에 들어온 진짜 이유 [사랑이 온다] | KBS 261212 방송",
-        "published": "2026-12-12T12:43:28Z"
+        "videoId": "a-eu75dRlns",
+        "title": "＂재판 네가 맡았다며＂진경이 하고싶은 말은 이미 다 해 본 민진웅 [사랑이 온다] | KBS 261213 방송",
+        "published": "2026-12-13T12:14:39Z"
       },
       {
-        "videoId": "FTQebzXIXfU",
-        "title": "［38화 하이라이트] ＂규영이가 엄마 며느리로 들어온다 하면 어떨 것 같아?＂의미심장한 배정남의 질문 [사랑이 온다] | KBS 261212 방송",
-        "published": "2026-12-12T12:42:29Z"
+        "videoId": "mKwnsQWrHC4",
+        "title": "＂번호도 몰라 이제＂윤하빈에게 몰래 쪽지를 준 하석진 [사랑이 온다] | KBS 261213 방송",
+        "published": "2026-12-13T12:05:58Z"
       },
       {
-        "videoId": "IjcVC0w6Nck",
-        "title": "[깜짝 엔딩] ＂엄마!＂안희연 앞에 나타난 윤하빈 [사랑이 온다] | KBS 261212 방송",
-        "published": "2026-12-12T12:41:48Z"
+        "videoId": "bKzoe2VyWzo",
+        "title": "＂그게 엄마 아니야?＂안희연이 만든 반찬을 버리는 최우정 [사랑이 온다] | KBS 261213 방송",
+        "published": "2026-12-13T11:56:27Z"
       },
       {
-        "videoId": "3AjcwWbribM",
-        "title": "＂둘이 데이트를 한다고?!＂탄로 난 박유나의 거짓말 [사랑이 온다] | KBS 261212 방송",
-        "published": "2026-12-12T12:35:49Z"
+        "videoId": "NwbTa50jBmQ",
+        "title": "＂해정이가 만들었다고 해＂윤하빈을 위해 반찬을 만든 안희연 [사랑이 온다] | KBS 261213 방송",
+        "published": "2026-12-13T11:50:37Z"
       },
       {
-        "videoId": "t2J6k-5RgCU",
-        "title": "＂비밀 꼭 지킬게＂진경에게만 속마음을 얘기하는 윤하빈 [사랑이 온다] | KBS 261212 방송",
-        "published": "2026-12-12T12:14:23Z"
+        "videoId": "agEXzBSf6CQ",
+        "title": "＂진짜예요?＂최우정의 거짓말에 동조하는 양대혁 [사랑이 온다] | KBS 261213 방송",
+        "published": "2026-12-13T11:38:19Z"
       },
       {
-        "videoId": "IFDNXwD20uI",
-        "title": "＂싹 다 지워＂엄마와 찍은 사진을 지우는 윤하빈 [사랑이 온다] | KBS 261212 방송",
-        "published": "2026-12-12T12:11:28Z"
+        "videoId": "q7v4oUry-Eg",
+        "title": "＂그쪽이 결이 협박했죠＂윤하빈이 숨기는 비밀을 눈치챈 하석진 [사랑이 온다] | KBS 261213 방송",
+        "published": "2026-12-13T11:35:25Z"
       },
       {
-        "videoId": "rIw5DJknAmw",
-        "title": "＂제 가난이 문제가 될까요＂본격적으로 재판을 준비하는 안희연 [사랑이 온다] | KBS 261212 방송",
-        "published": "2026-12-12T12:08:47Z"
+        "videoId": "U-Mm3q1fdkU",
+        "title": "＂엄마도 나 보고 싶어 하지 마＂윤하빈을 또 한 번 돌려보내는 안희연 [사랑이 온다] | KBS 261213 방송",
+        "published": "2026-12-13T11:30:20Z"
       }
     ],
     "yt-UC7lb15P-Hux7A5gBuhCxtuQ": [
@@ -2333,82 +2318,102 @@
     ],
     "yt-UC9w-h_ciMmX64TcLRcb1xPg": [
       {
-        "videoId": "R_5qXiKobkY",
-        "title": "전학생 전부 이탈하며 김우빈 리빌딩 대.실.패⁉️#기프트",
-        "published": "2026-12-12T13:59:00Z"
+        "videoId": "CId_EX4J2bM",
+        "title": "한시현의 변화구를 보고 멘탈이 흔들린 차빈😲 #기프트 EP.4 | tvN 261213 방송",
+        "published": "2026-12-13T13:06:28Z"
       },
       {
-        "videoId": "REc91Q75bf4",
-        "title": "정민용이 꺼낸 덕천의 히든카드 ✨SS급 천재 투수 차태훈✨#기프트",
-        "published": "2026-12-12T13:58:43Z"
+        "videoId": "8pSMbs9xPXE",
+        "title": "차빈의 구종 VS 한시현의 구속, 과연 승자는⁉️ #기프트 EP.4 | tvN 261213 방송",
+        "published": "2026-12-13T13:03:41Z"
       },
       {
-        "videoId": "mYYMPq_lmpg",
-        "title": "다 보이는 초능력 감독 김우빈이 이끌어낸 첫 승리✨#기프트",
-        "published": "2026-12-12T13:57:33Z"
+        "videoId": "WUVReis9avE",
+        "title": "차빈의 끝을 걱정한 김우빈, 다른 결과를 부탁한 서은수 #기프트 EP.4 | tvN 261213 방송",
+        "published": "2026-12-13T12:55:47Z"
       },
       {
-        "videoId": "uSXrP4C8M14",
-        "title": "덕천고 야구부에게 포기란 없다🔥#기프트",
-        "published": "2026-12-12T13:56:33Z"
+        "videoId": "jIWzesZ__Tk",
+        "title": "선발 투수 자리를 두고 맞붙게 된 차빈X한시현 #기프트 EP.4 | tvN 261213 방송",
+        "published": "2026-12-13T12:47:24Z"
       },
       {
-        "videoId": "hdJpWMEUzac",
-        "title": "김우빈 독설에 참다못해 폭발한 서은수🐰💢#기프트",
-        "published": "2026-12-12T13:55:34Z"
+        "videoId": "WG9VHMfpMfs",
+        "title": "김우빈, 박상남과 겹쳐 보이는 차빈에게 건넨 말 #기프트 EP.4 | tvN 261213 방송",
+        "published": "2026-12-13T12:44:13Z"
       },
       {
-        "videoId": "2RPamC2UGAo",
-        "title": "덕천즈 의리 지키는 주장 차빈🌟#기프트",
-        "published": "2026-12-12T13:54:36Z"
+        "videoId": "9DlkRNL3e54",
+        "title": "진심 어린 사과를 건넨 박상남, 다시는 보지 말자는 김우빈 #기프트 EP.4 | tvN 261213 방송",
+        "published": "2026-12-13T12:40:42Z"
       },
       {
-        "videoId": "ymiMtvfbZsc",
-        "title": "재능 없는 선수들은 알아서 하라는 김우빈의 독설💥#기프트",
-        "published": "2026-12-12T13:53:28Z"
+        "videoId": "aksF5MoFwOg",
+        "title": "\"투수 포기 못해요\" 변경된 포지션을 받아들이지 못하는 차빈 #기프트 EP.4 | tvN 261213 방송",
+        "published": "2026-12-13T12:30:32Z"
       },
       {
-        "videoId": "JFWX8BKWpxo",
-        "title": "또다시 도망가기 싫은 탄희의 마음💧#기프트",
-        "published": "2026-12-12T13:52:14Z"
+        "videoId": "useUC44R5Wc",
+        "title": "덕천고를 우승시킬 새로운 판을 짜는 김우빈👀 #기프트 EP.4 | tvN 261213 방송",
+        "published": "2026-12-13T12:22:08Z"
       },
       {
-        "videoId": "Dk1GXGPwKfY",
-        "title": "[덕천고 vs 성은고] 12/12 SS급 투수 차태훈 데뷔전 | 하이라이트 | #기프트",
-        "published": "2026-12-12T13:51:33Z"
+        "videoId": "ytrQrI872x4",
+        "title": "성과만으로는 팀을 지킬 수 없다는 현실에 좌절한 김우빈 #기프트 EP.4 | tvN 261213 방송",
+        "published": "2026-12-13T12:19:59Z"
       },
       {
-        "videoId": "-ZvxPLcmtxs",
-        "title": "방출 후보 발표한 김우빈💥 해체 위기의 덕천고⁉️#기프트",
-        "published": "2026-12-12T13:51:01Z"
+        "videoId": "IZEu4ahos0c",
+        "title": "[#뜨거운안녕 9-10화 요약] 장기 연애의 끝은 이별⁉️ 어떻게 이별까지 사랑하겠어 널 사랑하는 거지💗 둘이 사랑하게 해주라🥺🙏",
+        "published": "2026-12-13T05:00:08Z"
       },
       {
-        "videoId": "4779LKAAKqE",
-        "title": "[3화 요약] 💥방출 후보를 공개하겠습니다💥 재능 없는 선수는 OUT 선언한 김우빈의 덕천고 야구부 리빌딩⁉️👀 #기프트",
-        "published": "2026-12-12T13:50:11Z"
+        "videoId": "AtJPhyRpWgQ",
+        "title": "정신승리하면서 서바이벌 승부 조작하는 방송국장💥 #뜨거운안녕",
+        "published": "2026-12-13T04:00:30Z"
       },
       {
-        "videoId": "OLg8cHsWV1M",
-        "title": "3천 명 중 단 10명만 생존하는 고교 야구의 차가운 현실...😣#기프트",
-        "published": "2026-12-12T13:50:01Z"
+        "videoId": "W0petUnu0eQ",
+        "title": "10년 남친 앞에서 여친 집에 놀러 가겠다는 남사친;; #뜨거운안녕",
+        "published": "2026-12-13T04:00:08Z"
       },
       {
-        "videoId": "kdy2OgaGPQI",
-        "title": "[4화 예고] 김우빈의 억지(?)에 반발하는 승일과 덕천고즈🤷‍♂️ 그리고 시작되는 승일 VS 태훈의 투수전💥 #기프트 EP.4",
-        "published": "2026-12-12T13:26:48Z"
+        "videoId": "X054unC2v0Y",
+        "title": "철벽 치던 첫사랑이 냅다 곰신 여친 된 이유🐻🪖 #뜨거운안녕",
+        "published": "2026-12-13T04:00:08Z"
       },
       {
-        "videoId": "Ml_W80SRGHE",
-        "title": "3화 하이라이트 | 경기에 뛰지 못해도 끝까지 자리를 지킨 덕천고 선수들 #기프트 EP.3",
-        "published": "2026-12-12T13:25:20Z"
+        "videoId": "B-jI6ItlWdI",
+        "title": "[4화 선공개] 10년의 노력 🆚 SS 급 재능, 경기의 결과는⁉️ #기프트",
+        "published": "2026-12-13T02:00:40Z"
       },
       {
-        "videoId": "EkvOvhNIcNA",
-        "title": "3화 하이라이트 | (의리) 잔류 선수임에도 방출 선수들의 편에 선 차빈 #기프트 EP.3",
-        "published": "2026-12-12T13:22:29Z"
+        "videoId": "dUcSUuIqUVw",
+        "title": "[4화 예고] 마지막 승부를 통해 승일은 투수 자리를 지켜낼 수 있을까⚾ #기프트",
+        "published": "2026-12-13T01:00:34Z"
       }
     ],
     "yt-UCkbJc8jMcTXwhtmN5VMwfXg": [
+      {
+        "videoId": "itY8NQ1Whs8",
+        "title": "백결을 사랑한 적 없다는 왕희",
+        "published": "2026-12-13T02:30:39Z"
+      },
+      {
+        "videoId": "qg8Ys1-t-hY",
+        "title": "갑자기 사기가 확 오르네",
+        "published": "2026-12-13T02:30:21Z"
+      },
+      {
+        "videoId": "TZO0-sRC0Sk",
+        "title": "강말금... 매력 과하다",
+        "published": "2026-12-13T02:30:15Z"
+      },
+      {
+        "videoId": "CLldlGgnZLg",
+        "title": "[4회 선공개] 절망 속에서도 용기를 주는 안보현과 그런 그가 신경 쓰이는 하윤경 | 〈신의 구슬〉 12월 13일(일) 밤 10시 30분 방송",
+        "published": "2026-12-13T02:00:05Z"
+      },
       {
         "videoId": "lvH_pgLAaPM",
         "title": "신의 구슬 4회 예고편 - 반란을 일으키자는 겁니까?",
@@ -2463,51 +2468,111 @@
         "videoId": "T27BbaAZRds",
         "title": "내 질투에선 썩은 냄새가 나",
         "published": "2026-12-11T08:02:37Z"
-      },
-      {
-        "videoId": "85p_K-bErKc",
-        "title": "에이즈 환자 취급하는 하우스 메이트 키스로 응징하는 류화영 | 청춘시대 | 젭드_명장면 | JTBC 160729 방송 외",
-        "published": "2026-12-11T08:00:36Z"
-      },
-      {
-        "videoId": "0Dw-qjC8iSs",
-        "title": "내 입이 더러워?",
-        "published": "2026-12-11T08:00:11Z"
-      },
-      {
-        "videoId": "POKFcVJDtxk",
-        "title": "선물? 집에 놓고 왔다",
-        "published": "2026-12-09T08:03:13Z"
-      },
-      {
-        "videoId": "GL7zMOAZkP4",
-        "title": "깔깔 웃었잖아... 근데 왜?",
-        "published": "2026-12-09T08:00:26Z"
       }
     ],
     "yt-UCFCtZJTuJhE18k8IXwmXTYQ": [
       {
-        "videoId": "RByXhsYqBQ0",
-        "title": "50대에 살던 집까지 팔고 은퇴했다. 남들은 더 큰 집으로 이사 갈 때 고작 7평짜리 집을 선택한 이유｜건축탐구 집｜#골라듄다큐",
-        "published": "2026-12-12T11:00:06Z"
+        "videoId": "y_4g4yPXvy4",
+        "title": "그야말로 대박. 매일 8,000개씩 팔린다. 온라인 연 매출만 10억 달성! 온 가족이 떡 하나에 매달렸더니 공장까지 열게 된 찹쌀떡집｜극한직업｜#골라듄다큐",
+        "published": "2026-12-13T11:30:25Z"
       },
       {
-        "videoId": "S_Q2rY4CGJI",
-        "title": "다들 못 고친다고 말렸는데 결국 해냈다. 절을 뜯어고쳐 만든 부부의 집｜사찰 리모델링｜건축탐구 집｜#골라듄다큐",
-        "published": "2026-12-12T10:23:10Z"
+        "videoId": "-Tyql_DR6Z4",
+        "title": "오늘 선상 특식은 제대로 준비했다. 산더미 꽃게 라면｜악천후에 조업까지 포기하려 했는데 결국 만선｜봄보다 싸고 살은 더 꽉 찼다. 초겨울 꽃게가 진짜인 이유｜극한직업｜#골라듄다큐",
+        "published": "2026-12-13T11:30:14Z"
       },
       {
-        "videoId": "Z1toBGEGtrY",
-        "title": "추운 동네라 고생만 하는줄 알았더니 너무 잘 잡혀서 1일 1킹크랩｜냉장고가 몇 년 치 해산물로 꽉 찼다는 북유럽 겨울 밥상｜킹크랩부터 청어구이 송어｜인간과 바다｜#골라듄다큐",
-        "published": "2026-12-12T09:30:13Z"
+        "videoId": "4Iw0OTa5HTY",
+        "title": "1년이면 원금 회수. 치어 4억 5천만원어치 구매해서 어떻게 키우나 봤더니｜역대급 민물장어 양식장｜극한직업｜#골라듄다큐",
+        "published": "2026-12-13T10:56:04Z"
       },
       {
-        "videoId": "9NMsyOMlf8Q",
-        "title": "22억 건물을 잃고 카드 돌려막기로 생긴 빚만 오천만 원. 인적 드문 산골에서 노견 80마리를 돌보느라 위태로워진 노부부의 노후｜백세부자｜#골라듄다큐",
-        "published": "2026-12-12T09:00:35Z"
+        "videoId": "OekfYS8Mlfw",
+        "title": "\"의지가 약해서가 아니다\" 지방 만만하게 보면 큰코다치는 이유. 살 뺀 뒤 최소 2년은 버텨야 몸무게가 유지된다?｜요요를 부르는 몸속 스위치와 세트포인트｜취미는과학｜#골라듄다큐",
+        "published": "2026-12-13T10:30:30Z"
+      },
+      {
+        "videoId": "45nrg-aW5AI",
+        "title": "남편이 직접 지은 숲속 오두막에서 20년. 전기 없는 오지 마을에서 천국처럼 사는 부부｜딴 사람이 부르면 묵묵부답. 주인 목소리만 알아듣는 거위｜한국기행｜#골라듄다큐",
+        "published": "2026-12-13T10:00:21Z"
+      },
+      {
+        "videoId": "PUXkJcD1JvE",
+        "title": "성인 몸 만한 통발에 가득 찬 제철 홍게가 줄줄이 올라온다. 잠도 안 자고 쉼없이 일하는 홍게 어선 탔더니｜극한직업｜#골라듄다큐",
+        "published": "2026-12-13T09:30:13Z"
+      },
+      {
+        "videoId": "chlrrhWFeIw",
+        "title": "매실 농원 놀러 오라고 엽서 한 장 보냈더니 어느새 산골 밥집 주인이 됐다｜밥상까지 직접 깎아서 손님 대접하는 오지 부부｜산속 계곡 집의 여름 산골 한 상｜한국기행｜#골라듄다큐",
+        "published": "2026-12-13T09:00:31Z"
       }
     ],
     "yt-UC4LW3sOslC14Vn5bcoNUBkg": [
+      {
+        "videoId": "AWHmcyAz0i8",
+        "title": "자연의 빛깔로 현대와 소통하다 [특집 다큐 맞춤의 시간, 장인은 어떻게 살아남는가] | KBS 261213 방송",
+        "published": "2026-12-13T12:28:27Z"
+      },
+      {
+        "videoId": "3XvtPkYTT60",
+        "title": "전통은 살리고 쓰임은 넓히다 [특집 다큐 맞춤의 시간, 장인은 어떻게 살아남는가] | KBS 261213 방송",
+        "published": "2026-12-13T12:16:07Z"
+      },
+      {
+        "videoId": "22qoil8gDBw",
+        "title": "잃어버린 물건이 무엇인지도 모른다? 기록도 증거도 없는 약탈의 흔적 | KBS 취재파일 4321 20130310 방송",
+        "published": "2026-12-13T12:15:21Z"
+      },
+      {
+        "videoId": "J98u4OG3c6g",
+        "title": "오랜 세월 함께 지킨 공방, 일상 속 생활자기를 빚다 [특집 다큐 맞춤의 시간, 장인은 어떻게 살아남는가] | KBS 261213 방송",
+        "published": "2026-12-13T12:02:57Z"
+      },
+      {
+        "videoId": "pusdw_7vm2o",
+        "title": "전통을 넘어 새로운 시도 그리고 유기의 내일 [특집 다큐 맞춤의 시간, 장인은 어떻게 살아남는가] | KBS 261213 방송",
+        "published": "2026-12-13T11:57:01Z"
+      },
+      {
+        "videoId": "puuK1XpSeck",
+        "title": "찰나의 감각이 완성도를 결정한다 [특집 다큐 맞춤의 시간, 장인은 어떻게 살아남는가] | KBS 261213 방송",
+        "published": "2026-12-13T11:42:02Z"
+      },
+      {
+        "videoId": "BN1luRG16Yw",
+        "title": "2006년 11월 달력 그대로 멈춘 집, 숨진 지 6년 만에 백골로 발견됐다 | KBS 취재파일 4321 20130203 방송",
+        "published": "2026-12-13T11:15:33Z"
+      },
+      {
+        "videoId": "aFsKqfnDqVE",
+        "title": "\"돈 주면 다 해결돼\" 송환되지 않은 도피사범들의 뻔뻔한 육성 | KBS 취재파일 4321 20121007 방송",
+        "published": "2026-12-13T10:15:07Z"
+      },
+      {
+        "videoId": "igox3IufeY4",
+        "title": "마르고 닳도록 - 충무로 인쇄골목 72시간 [하이라이트 2부] | KBS 다큐멘터리 3일 20261207 방송",
+        "published": "2026-12-13T07:30:24Z"
+      },
+      {
+        "videoId": "Qbre-bsl3p4",
+        "title": "마르고 닳도록 - 충무로 인쇄골목 72시간 [하이라이트 1부] | KBS 다큐멘터리 3일 20261130 방송",
+        "published": "2026-12-13T07:10:23Z"
+      },
+      {
+        "videoId": "-KEmUhxQyMg",
+        "title": "쌀 한 포대 무게 33kg 괴물 삼치 등장! 풍랑주의보 뚫고 잡힌 정체 | KBS VJ 특공대 20180302 방송",
+        "published": "2026-12-13T06:15:25Z"
+      },
+      {
+        "videoId": "y3g2pI0-yDM",
+        "title": "비 한 방울 안 왔는데.. 네팔 대홍수의 진짜 원인 알아보니.. | KBS 이슈픽 20261025 방송",
+        "published": "2026-12-13T05:00:25Z"
+      },
+      {
+        "videoId": "tp5RmeEA7L4",
+        "title": "수마노탑이 편경에게 – 수마노탑 ㅣUHD 드오",
+        "published": "2026-12-13T00:00:09Z"
+      },
       {
         "videoId": "58ewYk1bXhw",
         "title": "가을과 겨울, 찰나의 순간을 위한 기다림 [다큐ON-Docu ON] | KBS 261212 방송",
@@ -2517,113 +2582,58 @@
         "videoId": "q1J6ucqL-64",
         "title": "그 여름, 강이 우리에게 가르쳐 준 것 [다큐ON-Docu ON] | KBS 261212 방송",
         "published": "2026-12-12T14:52:54Z"
-      },
-      {
-        "videoId": "sLx_9F6Zbro",
-        "title": "봄, 학의 도시에 백로가 산다 [다큐ON-Docu ON] | KBS 261212 방송",
-        "published": "2026-12-12T14:43:59Z"
-      },
-      {
-        "videoId": "KhC6kSH3bM4",
-        "title": "한 번 동상 걸리면 다 잘라야 한다, 영하 40도 아래로 떨어진 밤의 경고 | KBS 수요기획 20120606 방송",
-        "published": "2026-12-12T14:00:02Z"
-      },
-      {
-        "videoId": "VEsSY11YScY",
-        "title": "700여 명은 아직 행방조차 모른다? 감사원 감사와 조사로 드러난 충격적 숫자 | KBS 9층 시사국 20230716 방송",
-        "published": "2026-12-12T12:15:16Z"
-      },
-      {
-        "videoId": "5Iq_siWwGbc",
-        "title": "몇 대에 걸쳐서라도 압류될 수 있다는 경고, 끝이 보이지 않는 손배 가압류 악순환 | KBS 취재파일 4321 20130113 방송",
-        "published": "2026-12-12T11:15:38Z"
-      },
-      {
-        "videoId": "dzHQz7DAssE",
-        "title": "입구부터 출입 통제하는 폐쇄적인 중국인 정착촌? 제주에 생긴 제2, 3의 별장 | KBS 취재파일 4321 20130113 방송",
-        "published": "2026-12-12T10:15:05Z"
-      },
-      {
-        "videoId": "IoU-5CbBWBM",
-        "title": "미용실에서 밥을 먹는다고? 서울에는 없는 낮 12시 시골 미용실의 정체 | KBS VJ 특공대 20180406 방송",
-        "published": "2026-12-12T06:15:21Z"
-      },
-      {
-        "videoId": "ezUld9urRWw",
-        "title": "손오공의 고향 화과산을 닮은, 해발 1,900m 우공산  가보니| KBS 걸어서 세계 속으로 20260328 방송",
-        "published": "2026-12-12T02:00:34Z"
-      },
-      {
-        "videoId": "fAWiJ6pFG8E",
-        "title": "풀피리 새산조 – 풀피리 ㅣUHD 드오",
-        "published": "2026-12-12T00:00:24Z"
-      },
-      {
-        "videoId": "K_Vo9FAlmdQ",
-        "title": "70 넘으면 용역에서도 내보낸다? 나이 많다고 문 닫히는 일자리와 70쇼크 | KBS 수요기획 20120919 방송",
-        "published": "2026-12-11T14:00:11Z"
-      },
-      {
-        "videoId": "QX7lBrSjZWU",
-        "title": "\"북한 핵 57개 가지고 있어..\" 설마 핵 보유국 인정? 트럼프가 북한 핵을 언급한 이유| KBS 이슈픽 20261018 방송",
-        "published": "2026-12-11T13:00:08Z"
-      },
-      {
-        "videoId": "BOLRkADRT7A",
-        "title": "이박사부터 250까지, 가장 촌스럽고 가장 힙한 음악 '뽕짝'ㅣ KBS 다큐 인사이트 - 뽕짝 : 시대의 B면 261210 방송",
-        "published": "2026-12-11T12:00:07Z"
-      },
-      {
-        "videoId": "QVtcmu8Uuko",
-        "title": "한 달 월급으로 쌀 1킬로그램도 못 사는 현실, 풀을 뜯어먹다 강을 건넌 이유 | KBS 취재파일 4321 20111113 방송",
-        "published": "2026-12-11T11:15:09Z"
-      },
-      {
-        "videoId": "4fAngvh9_qU",
-        "title": "교통 문제 해결도 안 됐는데 왜 또 신도시일까? | KBS 시사기획 창 20190928 방송",
-        "published": "2026-12-11T10:15:30Z"
       }
     ],
     "yt-UCl_tB4AqPkkxuYcJQHz6dMw": [
       {
-        "videoId": "cXPruZcwQsQ",
-        "title": "아파트 단지에서 춥게 자면서 입양까지 거부한 고양이에게 숨겨진 사연｜고양이를 부탁해｜알고e즘",
-        "published": "2026-12-12T13:00:16Z"
+        "videoId": "AyigFu6pgYM",
+        "title": "“내 계정에 또 들어온 외국인” 계속 바꿔도 계속 뚫리는 비밀번호, 수학적으로 철통 보안 가능할까? #취미는과학 #몰아볼교양",
+        "published": "2026-12-13T12:30:05Z"
       },
       {
-        "videoId": "7e7-Cq0owgw",
-        "title": "\"화내기 싫지만... 정말 최악\" 버려지는 푸들 데려왔는데 악마견이었다? 알고 보니 똑똑이 천사였던 블랙 푸들 #몰아볼교양",
-        "published": "2026-12-12T12:30:05Z"
+        "videoId": "uApRj9rncZY",
+        "title": "\"항상 고맙고 미안해요\" 불편할 법도 한데 베트남 사돈에게 한집살이를 허락해 준 것도 모자라 큰방까지 내어준 시어머니｜다문화 고부열전｜알고e즘",
+        "published": "2026-12-13T12:00:15Z"
       },
       {
-        "videoId": "fVREpLeMPW8",
-        "title": "\"어떻게 이래요?\" 아픈 아이들까지 지극정성으로 돌보는 가족에 감탄한 설쌤 #몰아볼교양",
-        "published": "2026-12-12T12:00:14Z"
+        "videoId": "wtjG6kuXKcc",
+        "title": "“누추하지만 환영합니다~” 집 안 곳곳에 숨겨진 비밀이 있는 한국, 미국 부부의 홈 투어 #몰아볼교양",
+        "published": "2026-12-13T11:30:31Z"
       },
       {
-        "videoId": "B_1X4HQG-Uo",
-        "title": "“같이 마트로 출근했었는데” 영상 하나로 쓰리잡 관두고 구독자 75만 유튜버가 된 한국 남편♥미국 아내｜왔다! 내 손주｜알고e즘",
-        "published": "2026-12-12T11:30:07Z"
+        "videoId": "IW-87gaZeBA",
+        "title": "건전지 없는 손전등을 흔들자 불이 켜졌다… 자석이 전기를 만드는 순간｜취미는 과학｜알고e즘",
+        "published": "2026-12-13T11:30:27Z"
       },
       {
-        "videoId": "yi990DGFMAg",
-        "title": "\"아마 몽돌이 새끼일 거야\" 공장 마당 개집에 갓 난 강아지 한 마리를 두고 산으로 떠난 황구, 먼발치에서만 지켜보는 어미 복순이│세상에 나쁜 개는 없다│몰아볼교양",
-        "published": "2026-12-12T11:00:31Z"
+        "videoId": "R5yz0jz-ca8",
+        "title": "\"우리 은하에만 지구 같은 행성이 최대 500억 개?\" 천문학자들이 밝혀낸 지구 닮은 행성과 외계 문명의 조건 #몰아볼교양",
+        "published": "2026-12-13T11:00:32Z"
       },
       {
-        "videoId": "0S3uhNpn49I",
-        "title": "“죽으면 죽었지 걍 해부러~” 동생들도 숨찬데 체력 1등 해버리는 88세 태권도 할머니｜장수의 비밀｜알고e즘",
-        "published": "2026-12-12T10:30:32Z"
+        "videoId": "JxHcsOSvSoE",
+        "title": "\"여기 진짜 사랑 넘치네\" 떠돌이 강아지들 입양하자 다 같이 행복해졌다는 회사 대표 정체 #몰아볼교양",
+        "published": "2026-12-13T10:30:25Z"
       },
       {
-        "videoId": "knE3ewejL94",
-        "title": "\"제 마음을 말로는 다 표현할 수 없어서 이렇게 편지를 씁니다\" 번역기 써 가며 한국어 편지 쓴 네팔 사위, 장모님에게 꽃과 함께 건넨 깜짝 선물│왔다! 내 손주│몰아볼교양",
-        "published": "2026-12-12T10:00:17Z"
+        "videoId": "HdIhrodmH-w",
+        "title": "\"넌 짐승만도 못해\" 출산 열흘 앞둔 24살 베트남 며느리를 9개월째 혼자 둔 둘째 아들, 동아줄로 묶어서라도 끌고 가겠다는 72세 어머니의 눈물│다문화 고부열전│몰아볼교양",
+        "published": "2026-12-13T10:00:36Z"
       },
       {
-        "videoId": "SbGFxnCKJTE",
-        "title": "대한민국에 이런 섬이 있다고?! 북한과 불과 5km 떨어져 군인이 지키는 섬, 갈 수 없는 고향을 그리워하는 실향민들｜한국기행｜알고e즘",
-        "published": "2026-12-12T09:30:22Z"
+        "videoId": "cddwjvM_kdQ",
+        "title": "\"이렇게 귀여울 수가...\" 고양이 한 번 키워본 적 없는 초보 집사에게 찾아온 선물 같은 새끼 고양이 5남매｜고양이를 부탁해｜알고e즘",
+        "published": "2026-12-13T09:30:05Z"
+      },
+      {
+        "videoId": "1VTG8YpnB_c",
+        "title": "\"인력을 사서 하면 이렇게 못해요\" 김장 대모로 불리는 덕심 스님과 신도들, 스님이 농사지은 배추를 뽑고 절이고 치대는 단양 구인사의 김장 울력│한국기행│몰아볼교양",
+        "published": "2026-12-13T09:00:35Z"
+      },
+      {
+        "videoId": "mU-Vtm79pqw",
+        "title": "초록 사과를 공으로 착각하는 의외의 이유 I 난생처음 인공지능 - 에이랑 아이랑",
+        "published": "2026-12-13T09:00:29Z"
       }
     ],
     "yt-UCaBwNyKKjDaYIzS8dhyaXBA": [
@@ -2705,6 +2715,16 @@
     ],
     "yt-UCpdvFXMZkqFLdp1nagLkOhg": [
       {
+        "videoId": "TBXwZ63GGEA",
+        "title": "[사람과사람들] 작은 간이역의 학생들 | 19931108 KBS방송",
+        "published": "2026-12-13T13:00:18Z"
+      },
+      {
+        "videoId": "obhN7FE5bcc",
+        "title": "공포명작극장 - 브링크 [슈퍼선데이] | KBS 19960804 방송",
+        "published": "2026-12-13T10:00:33Z"
+      },
+      {
         "videoId": "dNG0g9LLr_g",
         "title": "[사람과사람들] 게임왕국을 꿈꾸는 아이들 | 19931101 KBS방송",
         "published": "2026-12-12T13:00:36Z"
@@ -2768,19 +2788,14 @@
         "videoId": "Pc_kWr1uSw0",
         "title": "[멋진 친구들] 172회 어긋난 궁합 | 20001226 KBS 방송",
         "published": "2026-12-03T13:00:24Z"
-      },
-      {
-        "videoId": "apqeNv1fVVs",
-        "title": "[멋진 친구들] 171회 세상에서 가장 아름다운 쇼 | 20001225 KBS 방송",
-        "published": "2026-12-02T13:00:17Z"
-      },
-      {
-        "videoId": "EJT-NHlieu0",
-        "title": "[무지개 장군들] 1회 | 19910304 KBS 방송",
-        "published": "2026-12-01T13:00:10Z"
       }
     ],
     "yt-UC6wiUwl7dPhZOAM92lGgKPg": [
+      {
+        "videoId": "r2xkVVeXoQs",
+        "title": "돈 없이 해금 배우러 서울대로 유학 온 터키남의 한국 살이 | KBS 180807 방송",
+        "published": "2026-12-13T09:00:28Z"
+      },
       {
         "videoId": "AlPkKe-mfGQ",
         "title": "\"8살부터 오빠 밥을 챙겼어요\" 부모님 대신 13살 장애인 오빠를 챙기는 초등학교 1학년 딸 | KBS 200305 방송",
@@ -2850,14 +2865,14 @@
         "videoId": "Vyc2R3F42dA",
         "title": "[병호 씨는 딸 바보] (12/15) [인간극장/Screening Humanity] | KBS 261210 방송",
         "published": "2026-12-10T08:08:14Z"
-      },
-      {
-        "videoId": "CI7R53qAMO4",
-        "title": "[병호 씨는 딸 바보] (11/15) [인간극장/Screening Humanity] | KBS 261210 방송",
-        "published": "2026-12-10T08:03:58Z"
       }
     ],
     "yt-UCbeZPOz8uaHstEIbkqBOnGg": [
+      {
+        "videoId": "0bupvnDxD8I",
+        "title": "한낮에도 해가 뜨지 않는 극야의 땅. 긴 어둠과 추위를 이겨내는 핀란드 사람들의 특별한 겨울나기 | 북유럽 사우나 | 세계테마기행 | #세테깅",
+        "published": "2026-12-13T06:00:05Z"
+      },
       {
         "videoId": "8HvbC8lBkX0",
         "title": "한국에서는 생태계 파괴하는 유해조수 골칫거리가 중국에서는 돈 벌어주는 고마운 새?｜가마우지로 낚시하는 신박한 중국 낚시 방법｜세계테마기행｜#골라듄다큐",
@@ -2917,11 +2932,6 @@
         "videoId": "UPhjxhIH5Po",
         "title": "한국인들은 보자마자 경악?! 양식장에서 끌어올린 참치 그 자리에서 해체하더니｜몰타 참다랑어 양식장｜세계테마기행｜#세테깅",
         "published": "2026-11-27T05:00:38Z"
-      },
-      {
-        "videoId": "3-kwC5oNgN8",
-        "title": "다리 아픈 사람은 어떡하라고? 엘리베이터 전혀 없는 24층 고층 아파트 주민들의 삶 | 세계테마기행 | #세테깅",
-        "published": "2026-11-26T09:00:02Z"
       }
     ],
     "yt-UC7Pc7sflxGNdgh-ep_jlbEg": [
@@ -3003,6 +3013,11 @@
     ],
     "yt-UCmN4xFSlmWw-_d2riM-ep0A": [
       {
+        "videoId": "2c7sJrwU86E",
+        "title": "#BehindTheScenes EP04_풍화🌬️",
+        "published": "2026-12-13T08:00:18Z"
+      },
+      {
         "videoId": "FY_Cp1Naxec",
         "title": "#BehindTheScenes EP03_영산회상🧘🏻‍♀️",
         "published": "2026-12-12T08:00:21Z"
@@ -3071,14 +3086,19 @@
         "videoId": "p0o5Ciyr3yg",
         "title": "(12/3) 청년교육단원 수료발표회 [청년:이음] - 민속악단 19인🔥",
         "published": "2026-11-28T01:01:00Z"
-      },
-      {
-        "videoId": "zOgL_7_Gt2k",
-        "title": "(12/3) 청년교육단원 수료발표회 [청년:이음] - 정악단 13인🌿",
-        "published": "2026-11-28T01:00:28Z"
       }
     ],
     "yt-UCHlSeJxRIXZWMARC2oMwmcQ": [
+      {
+        "videoId": "_EGftKakWxY",
+        "title": "윤봉길 의사의 의거를 기념해 쓴 김구의 〈휘호〉, 추정 감정가는? [TV쇼 진품명품] | KBS 261213 방송",
+        "published": "2026-12-13T07:40:14Z"
+      },
+      {
+        "videoId": "2zNAy9c31lE",
+        "title": "5년 차 수의사 아내와 석 달 차 수의사 남편. 남편 건학 씨의 새 일터가 하필 아내가 근무하는 동물병원이다... 그렇게 아내는 나의 보스가 되었다! [인간극장] KBS 방송",
+        "published": "2026-12-13T06:00:33Z"
+      },
       {
         "videoId": "hjI9Dm2PcgU",
         "title": "어머니의 일편단심과 아들의 효심이 만든 성수동 43년 족발집 [동네 한 바퀴] | KBS 261212 방송",
@@ -3143,19 +3163,14 @@
         "videoId": "3qL0X5AZRiw",
         "title": "서대전 나들목을 지나면 보인다는 거대 불상! 과연 누가 왜 만든 걸까? KBS 261209 방송",
         "published": "2026-12-10T10:45:29Z"
-      },
-      {
-        "videoId": "sND-w4swvN8",
-        "title": "🥩🎂꽃보다 예쁜 고기케이크! 고기케이크로 연 인생 2막 [2TV 생생정보] KBS 261209 방송",
-        "published": "2026-12-10T10:30:38Z"
-      },
-      {
-        "videoId": "2AJVDvew77E",
-        "title": "[TV쇼 진품명품 예고] 12월 13일(일) 오전 11시 10분 KBS1TV",
-        "published": "2026-12-10T08:31:29Z"
       }
     ],
     "yt-UCKdvqF-mmgiifS_pinO_bRA": [
+      {
+        "videoId": "dycnOmjkZZk",
+        "title": "“소화 안 돼 위장약 먹었는데” 체한 줄 알았는데 패혈증 직전까지? 위염과 헷갈리는 '담석증'│명의│#EBS건강",
+        "published": "2026-12-13T11:00:22Z"
+      },
       {
         "videoId": "QYPXRiyMpVE",
         "title": "“7명 중 1명이 만성콩팥병” 콩팥은 한 번 망가지면 결국 투석밖에 없을까? │명의│#EBS건강",
@@ -3225,14 +3240,19 @@
         "videoId": "wRaqnQU8uhE",
         "title": "비만 주사제의 부작용에 대한 오해와 진실 #명의 #ebs #건강",
         "published": "2026-12-04T06:00:28Z"
-      },
-      {
-        "videoId": "Camue1WfHiQ",
-        "title": "배가 고프지 않는데도 간식을 찾는 이유 #명의 #ebs #건강",
-        "published": "2026-12-04T06:00:25Z"
       }
     ],
     "yt-UCjPqSbyqm5IZEoXu7I-KPag": [
+      {
+        "videoId": "6ZfccNi_hRQ",
+        "title": "\"김유신이 오기 전에 끝내라!\" 비담이 월성을 노린 계획 (KBS_2026.12.12.방송)",
+        "published": "2026-12-13T06:30:08Z"
+      },
+      {
+        "videoId": "5J6Bc4g6moA",
+        "title": "고구려에 패한 후 트라우마에 빠진 당 태종 (KBS_2026.12.12.방송)",
+        "published": "2026-12-13T06:00:08Z"
+      },
       {
         "videoId": "GoiL0_zXtPs",
         "title": "백제 의자왕이 신라라면 치를 떠는 진짜 이유 (KBS_2002.04.27.방송)",
@@ -3297,19 +3317,24 @@
         "videoId": "Qa6n-zAIPfA",
         "title": "신라를 공포에 떨게 했던 의자왕의 실체 (KBS_2015.11.08.방송)",
         "published": "2026-12-01T08:02:08Z"
-      },
-      {
-        "videoId": "1vlnlurOtP8",
-        "title": "한국 자동차의 심장을 만들어라! 알파엔진 개발 신화 (KBS_2005.08.19.방송)",
-        "published": "2026-12-01T08:00:07Z"
-      },
-      {
-        "videoId": "V2ZTyuGZGA8",
-        "title": "연개소문, 고구려를 구한 영웅인가 멸망시킨 역적인가? (KBS_2015.11.15.방송)",
-        "published": "2026-11-30T08:02:09Z"
       }
     ],
     "yt-UCFw4M1BJYYdN1YtS8SzlDzg": [
+      {
+        "videoId": "1aVz6Bnv52A",
+        "title": "과들루프 여행 [ 걸어서 세계속으로 611회 ] KBS 190727 방송",
+        "published": "2026-12-13T13:00:17Z"
+      },
+      {
+        "videoId": "Km6VDB0h4zc",
+        "title": "모로코 여행 [걸어서 세계속으로 890회] KBS 250531 방송",
+        "published": "2026-12-13T11:00:02Z"
+      },
+      {
+        "videoId": "ReTCW1tdVJA",
+        "title": "트레킹 명소 모음 합천 모산재, 제천 동산, 오대산 [트레킹노트 세상을 걷다 422회] KBS 260620 방송",
+        "published": "2026-12-13T05:00:38Z"
+      },
       {
         "videoId": "QHYq5i1A9Ig",
         "title": "서호주 여행 [ 걸어서 세계속으로 481회 풀버전] KBS 160423 방송",
@@ -3369,19 +3394,49 @@
         "videoId": "mzsju0g-BLY",
         "title": "영국 켄트 여행 [ 걸어서 세계속으로 414회 풀버전 ] KBS 141122 방송",
         "published": "2026-12-10T14:30:13Z"
-      },
-      {
-        "videoId": "XyKOetl_IC8",
-        "title": "미국 유타 여행 [걸어서 세계속으로 409회 풀버전] KBS 141018 방송",
-        "published": "2026-12-10T13:30:18Z"
-      },
-      {
-        "videoId": "GjS6_e3AaI4",
-        "title": "보성 제암산 트레킹 [트레킹노트 세상을 걷다 418회] KBS 260523",
-        "published": "2026-12-10T11:00:22Z"
       }
     ],
     "yt-UCR9gReM5VhQ_8brqQrBaVCA": [
+      {
+        "videoId": "5eKFWPLq4rA",
+        "title": "신동엽이 이혜영한테 질척거렸다고?🤣 동엽신을 제대로 멘붕에 빠뜨린 이혜영의 거침없는 소개팅 썰 폭로 ㅋㅋ #인생술집",
+        "published": "2026-12-13T10:00:37Z"
+      },
+      {
+        "videoId": "yG8Y5fP0mjw",
+        "title": "밥도둑이 한 상에 두 개나!!😋 이서진의 폭풍 젓가락질을 부른 얼큰한 매운탕과 든든한 제육볶음 한 상🍲 #삼시세끼어촌편5",
+        "published": "2026-12-13T09:00:42Z"
+      },
+      {
+        "videoId": "cA3wq6z8vM8",
+        "title": "글씨 키워준 게 뭐라고😅 한시도 조용할 날 없는 찐친 이서진 X 차승원 ㅋㅋ #삼시세끼어촌편5",
+        "published": "2026-12-13T09:00:11Z"
+      },
+      {
+        "videoId": "3L9g7pbnuH8",
+        "title": "강형욱의 논란에도 굳건했던 믿음🥹 오랜 시간 함께한 동생이기에 더욱 단단했던 박세리의 변함없는 의리💗 #남겨서뭐하게",
+        "published": "2026-12-13T08:00:27Z"
+      },
+      {
+        "videoId": "nDCsGrNsVNI",
+        "title": "40년 만에 밝혀진 짝사랑 상대 ㄷㄷ 🫢 왕년에 인기남 김용건이 고두심에게 전한 뒤늦은 사랑 고백💘 #회장님네사람들",
+        "published": "2026-12-13T07:00:15Z"
+      },
+      {
+        "videoId": "gpU3cl-BU64",
+        "title": "모아둔 돈 없이 8억 집을 계약부터⁉️ 내 집 마련 욕심에 앞뒤 안 가리고 계약한 부부😱 #이호선상담소",
+        "published": "2026-12-13T06:00:28Z"
+      },
+      {
+        "videoId": "GyrpsOGKMQY",
+        "title": "남편 때문에 커뮤니티 중독⁉️ 나는 솔로에서 만난 아내가 바람난 남편 사연에 과몰입하게 된 이유💥 #김창옥쇼2",
+        "published": "2026-12-13T05:00:48Z"
+      },
+      {
+        "videoId": "KSYJmpiW_YM",
+        "title": "고등학생의 나이에 가장이 된 장녀😢 아빠의 빈자리를 채우기 위해 엄마와 동생들을 책임지느라 자신을 잃어버린 딸💧 #김창옥쇼2",
+        "published": "2026-12-13T05:00:09Z"
+      },
       {
         "videoId": "oadm8QDItZ4",
         "title": "머리 쓸어넘기는 건 반칙이지!!💘 섹시한 매력으로 김희철 제대로 유혹하는 서지혜🫣 #인생술집",
@@ -3416,53 +3471,28 @@
         "videoId": "OmPdMAe2NPc",
         "title": "시어머니보다 냉정한 친정엄마?!😤 딸 부부의 역할 분담이 못마땅한 엄마의 일침💥 #김창옥쇼2",
         "published": "2026-12-12T06:00:41Z"
-      },
-      {
-        "videoId": "NNlXpCNcRfE",
-        "title": "30만 원짜리가 1,000만 원이 되었다고?😮 재테크를 핑계로 물건 수집광이 되어버린 남편😰 #김창옥쇼2",
-        "published": "2026-12-12T06:00:21Z"
-      },
-      {
-        "videoId": "B6xcUhD2Me4",
-        "title": "금쪽이 이서진 케어하기 참 힘들다😂 잔소리할 일만 만드는 이서진 감시하느라 바쁜 한지민😅 #그냥사람친구",
-        "published": "2026-12-11T13:30:36Z"
-      },
-      {
-        "videoId": "wRAC-LYX0Kg",
-        "title": "캐비아가 불러온 76만 원의 후폭풍?!💸 상상을 초월하는 영수증에 충격받은 경영학과 출신 이서진😵 #그냥사람친구",
-        "published": "2026-12-11T13:30:33Z"
-      },
-      {
-        "videoId": "w3cg7Rdhf7U",
-        "title": "어느 곳에도 유재석 편은 없음 ㅋㅋ 😜 멤버들에 이어 제작진까지 합세한 유재석 놀리기😆 #식스센스2",
-        "published": "2026-12-11T09:00:31Z"
-      },
-      {
-        "videoId": "LpzmiFoNC5Y",
-        "title": "고부 갈등 끝에 자결한 며느리 박 씨🫢 알고 보니 진범은...?! #벌거벗은한국사3 EP.10",
-        "published": "2026-12-11T08:49:27Z"
-      },
-      {
-        "videoId": "84Dt7AijJZM",
-        "title": "둘 중 한 명은 거짓말을 하고 있다!! 살인미수 VS 자해공갈 #벌거벗은한국사3 EP.10",
-        "published": "2026-12-11T08:43:00Z"
-      },
-      {
-        "videoId": "JQdLf-6odcg",
-        "title": "이게 바로 경력직과 새싹의 온도 차이 ㅋㅋ 지도도 안 보고 여유로운 이서진이 답답한 새싹 수발러 한지민🌱  #그냥사람친구",
-        "published": "2026-12-11T08:00:33Z"
-      },
-      {
-        "videoId": "k0cooxwdWHk",
-        "title": "너만 바람피워? 나도 피워!💔 사랑도 대화도 사라진 부부 사이에서 벌어지는 비극의 삼박자💥 #이호선상담소",
-        "published": "2026-12-11T07:00:01Z"
       }
     ],
     "yt-UCp3Vy7dFjIheDLbMekpdMQw": [
       {
-        "videoId": "JY3yHQVN04c",
+        "videoId": "keIVV7YE4-s",
         "title": "🔴LIVE  오싹오싹 공포💥 ‘전설의 고향‘👻이 돌아왔다! 연속 방송🔥#공포#전설#전설의고향",
-        "published": "2026-12-12T12:09:15Z"
+        "published": "2026-12-13T12:26:40Z"
+      },
+      {
+        "videoId": "zrI2uL5hWwg",
+        "title": "5년 만에 깨어난 식물인간 남편, 근데 아내는 임신 중이었다?! #사랑과전쟁 | 당신이잠든사이에 | KBS 2008.11.28",
+        "published": "2026-12-13T09:00:30Z"
+      },
+      {
+        "videoId": "WXaSbWT5YIY",
+        "title": "24년 만에 만나는 전교 2등 친구. 전교 1등인 나와 신경전을 벌였던 그때 그 친구가 보고싶다 #사랑을싣고 | 전인화 | KBS 1997.01.24",
+        "published": "2026-12-13T06:00:23Z"
+      },
+      {
+        "videoId": "vnNqZTAqWbY",
+        "title": "[가요무대] 이별하는 마음은 찬바람 불어 이별할 때 마음은 겨울이라네... | 권성희, 배일호, 이자연| KBS 1995.03.20",
+        "published": "2026-12-13T03:00:35Z"
       },
       {
         "videoId": "SlvwWVfqCHg",
@@ -3518,21 +3548,6 @@
         "videoId": "tsYD7Mfi5iQ",
         "title": "신혜 손에 흥건한 피가..?!? 싱글즈 우당탕탕 낚시 첫 도전기 #황신혜의같이삽시다 | 예고 | KBS 2026.12.16",
         "published": "2026-12-10T05:00:37Z"
-      },
-      {
-        "videoId": "0JAK5Idq9q8",
-        "title": "명문대에 갔더니 의절당한 양반가 딸. 시한부 선고까지 받은 비운의 톱스타 #이것이인생이다 | KBS 2003.10.14",
-        "published": "2026-12-10T03:00:21Z"
-      },
-      {
-        "videoId": "tId-Fm6zno4",
-        "title": "(Full) 빚더미 속에서도 홀로 삼 남매를 키워낸 싱글맘 청옥씨의 인생사 #인간극장 | KBS 2008.09.08",
-        "published": "2026-12-10T01:00:04Z"
-      },
-      {
-        "videoId": "COdMP3ipby8",
-        "title": "※미방분※ 명인에게 인정받은 김치?! 황신혜표 김치 레시피 대공개💥 #황신혜의같이삽시다 | KBS 2026.12.09",
-        "published": "2026-12-09T11:30:05Z"
       }
     ],
     "yt-UCRV0Gb4i99Aj9UiqCE8xlvw": [
