@@ -1,6 +1,6 @@
 {
   "_comment": "유튜브 나라별 막힘 점검이 스스로 적는다 — 손으로 고치지 않는다.",
-  "checkedOn": "2026-12-07",
+  "checkedOn": "2026-12-14",
   "channels": 96,
   "sawVideos": 96,
   "blocked": [
@@ -9,10 +9,10 @@
     "UC78PMQprrZTbU0IlMDsYZPw",
     "UC7lb15P-Hux7A5gBuhCxtuQ",
     "UC9w-h_ciMmX64TcLRcb1xPg",
+    "UCF4Wxdo3inmxP-Y59wXDsFw",
     "UCS_hnpJLQTvBkqALgapi_4g",
     "UChpjIaEgwtDZtmWEkzFulSA",
     "UCkbJc8jMcTXwhtmN5VMwfXg",
-    "tbn-busan",
-    "tbn-ulsan"
+    "tbn-busan"
   ]
 }

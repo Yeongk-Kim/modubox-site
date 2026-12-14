@@ -6,20 +6,20 @@
 
 | 잰 날 | 채널 | 영상을 본 채널 | 쓴 쿼터 |
 |---|---|---|---|
-| 2026-12-07 | 96 | 96 | 약 108 단위 |
+| 2026-12-14 | 96 | 96 | 약 108 단위 |
 
 | 카드 | 채널 | 미 | 캐 | 일 | 호 | (한) | 삽입 불허 | 막힌 영상 보기 |
 |---|---|---|---|---|---|---|---|---|
-| `arirang-radio` | 아리랑 라디오 (영어) | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
+| `arirang-radio` | 아리랑 라디오 (영어) | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | The Rehearsal with Olivia Marsh (올리비아 마쉬 — blocked=BY,RU |
 | `bbs-radio` | BBS 불교방송 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
-| `bbs-radio-video` | BBS 라디오 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | 겨울이 성큼! ❄️ 쭝카 드라이브🚗와 함께 흥겨운 음악 여행~🎶 ¦ 💙쭝 — blocked=BY,RU |
+| `bbs-radio-video` | BBS 라디오 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
 | `cbs-musicfm` | CBS 음악FM | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
 | `cbs-standardfm` | CBS 표준FM | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
 | `cpbc-radio` | cpbc 라디오 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
 | `ebs-fm` | EBS FM | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
 | `febc-daejeon` | 극동방송 대전 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
 | `febc-seoul` | 극동방송 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
-| `gugak-fm` | 국악방송 라디오 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | 좋은 밤 라이브 with 김율희 #이세준의음악이좋은밤 ¦ 261202 방 — blocked=BY,RU |
+| `gugak-fm` | 국악방송 라디오 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
 | `ifm-radio` | 경인방송 iFM | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
 | `kbs-1radio` | KBS 1라디오 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
 | `kbs-classicfm` | KBS 클래식FM | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
@@ -28,7 +28,7 @@
 | `kbs-daejeon-radio` | KBS대전 라디오 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
 | `kbs-happyfm` | KBS 2라디오 해피FM | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
 | `kbs-suncheon` | KBS순천 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
-| `kfn-radio` | 국방FM (KFN) | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | 3시 라이브 KFN라디오 김종서의 러빙유 뮤직퀴즈쇼 With 채은정 — blocked=RU |
+| `kfn-radio` | 국방FM (KFN) | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | 2시 라이브 KFN라디오 김종서의 러빙유 이스트 브릿지 빌보드 차트 Wi — blocked=BY,RU |
 | `kradio-am1230` | KRadio AM1230 우리방송 (LA) | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
 | `kradio-ny-1660` | K-Radio AM1660 (뉴욕) | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
 | `mbc-busan-radio` | 부산MBC 라디오 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
@@ -36,37 +36,37 @@
 | `mbc-sfm` | MBC 표준FM | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
 | `mbc-trot` | MBC 트로트라디오 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
 | `obs-radio` | OBS 라디오 FM99.9 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
-| `radio-hankook-seattle` | 라디오한국 AM1450 (시애틀) | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
+| `radio-hankook-seattle` | 라디오한국 AM1450 (시애틀) | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | 시애틀라디오한국 실시간 정관 혁신부터 테크에이스 AI 파트너십까지 총정리 — blocked=BY,RU |
 | `radio-korea-atlanta` | 애틀랜타 라디오코리아 AM790 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
 | `radio-korea-la` | Radio Korea (LA, AM 1540) | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
 | `radio-seoul-la` | 라디오 서울 AM1650 (LA) | 2/2 | 2/2 | 2/2 | 2/2 | 2/2 | 0 | — |
 | `sbs-lovefm` | SBS 러브FM | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
 | `sbs-powerfm` | SBS 파워FM | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
-| `tbn-busan` | tbn 부산교통방송 | 5/5 | 4/5 | 5/5 | 5/5 | 4/5 | 0 | 송년회에서 이 노래 모르면 섭섭하죠! 요즘 대세 트로트부터 추억의 명곡까 — blocked=AD,AE,AF,AG,AI,AL,AM,AO,AR,AW,AZ,BA,BB,BD,BE,BF,BG,BH,BI,BJ,BL,BM,BN,BO,BR,BS,BW,BY,BZ,CA,CD,CF,CG,CI,CL,CM,CN,CO,CR,CV,CY,CZ,DJ,DM,DO,DZ,EC,EG,EH,ER,ES,ET,FJ,FK,FM,FR,GA,GD,GE,GF,GH,GM,GN,GP,GQ,GR,GT,GW,GY,HK,HN,HR,HT,HU,ID,IL,IN,IQ,IR,IT,JM,JO,KE,KG,KH,KM,KN,KP,KR,KW,KY,KZ,LA,LB,LC,LK,LR,LS,LU,LY,MA,MC,MD,ME,MF,MG,MH,MK,ML,MM,MN,MO,MQ,MR,MS,MT,MU,MV,MW,MX,MY,MZ,NA,NC,NE,NG,NI,NL,NP,OM,PA,PE,PF,PG,PH,PK,PL,PM,PS,PT,PW,PY,QA,RE,RO,RS,RU,RW,SA,SC,SD,SG,SH,SI,SK,SL,SM,SN,SO,SR,ST,SV,SY,SZ,TC,TD,TF,TG,TH,TJ,TL,TM,TN,TR,TT,TW,TZ,UA,UG,UY,UZ,VA,VC,VE,VG,VI,VN,YE,YT,ZA,ZM,ZW |
+| `tbn-busan` | tbn 부산교통방송 | 5/5 | 4/5 | 5/5 | 5/5 | 4/5 | 0 | 트로트 모음 #트로트 메들디 #인기트로트 #웃음은 덤 #tbn부산교통방송 — blocked=AD,AE,AF,AG,AI,AL,AM,AO,AR,AW,AZ,BA,BB,BD,BE,BF,BG,BH,BI,BJ,BL,BM,BN,BO,BR,BS,BW,BY,BZ,CA,CD,CF,CG,CI,CL,CM,CN,CO,CR,CV,CY,CZ,DJ,DM,DO,DZ,EC,EG,EH,ER,ES,ET,FJ,FK,FM,FR,GA,GD,GE,GF,GH,GM,GN,GP,GQ,GR,GT,GW,GY,HK,HN,HR,HT,HU,ID,IL,IN,IQ,IR,IT,JM,JO,KE,KG,KH,KM,KN,KP,KR,KW,KY,KZ,LA,LB,LC,LK,LR,LS,LU,LY,MA,MC,MD,ME,MF,MG,MH,MK,ML,MM,MN,MO,MQ,MR,MS,MT,MU,MV,MW,MX,MY,MZ,NA,NC,NE,NG,NI,NL,NP,OM,PA,PE,PF,PG,PH,PK,PL,PM,PS,PT,PW,PY,QA,RE,RO,RS,RU,RW,SA,SC,SD,SG,SH,SI,SK,SL,SM,SN,SO,SR,ST,SV,SY,SZ,TC,TD,TF,TG,TH,TJ,TL,TM,TN,TR,TT,TW,TZ,UA,UG,UY,UZ,VA,VC,VE,VG,VI,VN,YE,YT,ZA,ZM,ZW |
 | `tbn-chungbuk` | tbn 충북교통방송 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
 | `tbn-daegu` | tbn 대구교통방송 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
 | `tbn-daejeon` | tbn 대전교통방송 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
-| `tbn-gyeongin` | tbn 경인교통방송 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | 그래도, 겨울은 겨울답게☃️ 금요일의 책갈피🔖 오늘 나눠볼 한 구절은?  — blocked=BY,RU |
+| `tbn-gyeongin` | tbn 경인교통방송 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
 | `tbn-head` | tbn 교통방송 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
-| `tbn-ulsan` | tbn 울산교통방송 | 4/5 | 4/5 | 4/5 | 4/5 | 4/5 | 0 | 2026.12.04.(금) tbn 차차차(오늘의 TMI) — blocked=AD,AE,AF,AG,AI,AL,AM,AO,AQ,AR,AS,AT,AU,AW,AX,AZ,BA,BB,BD,BE,BF,BG,BH,BI,BJ,BL,BM,BN,BO,BQ,BR,BS,BT,BV,BW,BY,BZ,CA,CC,CD,CF,CG,CH,CI,CK,CL,CM,CO,CR,CU,CV,CW,CX,CY,CZ,DE,DJ,DK,DM,DO,DZ,EC,EE,EG,EH,ER,ES,ET,FI,FJ,FK,FM,FO,FR,GA,GB,GD,GE,GF,GG,GH,GI,GL,GM,GN,GP,GQ,GR,GS,GT,GU,GW,GY,HK,HM,HN,HR,HT,HU,ID,IE,IL,IM,IN,IO,IQ,IR,IS,IT,JE,JM,JO,JP,KE,KG,KH,KI,KM,KN,KP,KR,KW,KY,KZ,LA,LB,LC,LI,LK,LR,LS,LT,LU,LV,LY,MA,MC,MD,ME,MF,MG,MH,MK,ML,MM,MN,MO,MP,MQ,MR,MS,MT,MU,MV,MW,MX,MY,MZ,NA,NC,NE,NF,NG,NI,NL,NO,NP,NR,NU,NZ,OM,PA,PE,PF,PG,PH,PK,PL,PM,PN,PR,PS,PT,PW,PY,QA,RE,RO,RS,RU,RW,SA,SB,SC,SD,SE,SG,SH,SI,SJ,SK,SL,SM,SN,SO,SR,SS,ST,SV,SX,SY,SZ,TC,TD,TF,TG,TH,TJ,TK,TL,TM,TN,TO,TR,TT,TV,TW,TZ,UA,UG,UM,US,UY,UZ,VA,VC,VE,VG,VI,VN,VU,WF,WS,YE,YT,ZA,ZM,ZW |
+| `tbn-ulsan` | tbn 울산교통방송 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
 | `tbs-efm` | TBS eFM (영어) | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
 | `tbs-fm` | TBS 시민의방송 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
-| `ubc-radio` | ubc 울산방송 라디오 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
+| `ubc-radio` | ubc 울산방송 라디오 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | 3부 - 법대로 하시죠 🚀구언수 변호사 ㅣ 전선민의 유데 ㅣ 202612 — blocked=BY,RU |
 | `wbs-radio` | WBS 원음방송 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
 | `ytn-radio` | YTN 라디오 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
 | `UC271vX3c3kYZsgpz7-zPBoA` | KBS 깔깔티비 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
 | `UC33yEDM8q3N8BeMpZMdP66Q` | TVCHOSUN MUSIC | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
-| `UC3re3ueOE_6VZK85zlEUWFA` | SBS Catch | 0/5 | 0/5 | 0/5 | 0/5 | 5/5 | 0 | 굿파트너2 3-4회 핵심만🔎 37분 몰아보기(By 고몽) #굿파트너2 # — allowed=KR |
+| `UC3re3ueOE_6VZK85zlEUWFA` | SBS Catch | 1/5 | 1/5 | 1/5 | 1/5 | 5/5 | 0 | "나 변호사 되고 싶거든" 어느새 성장한 재희가 대견한 차은경✨ #굿파트 — allowed=KR |
 | `UC4LW3sOslC14Vn5bcoNUBkg` | KBS 다큐 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
-| `UC6erIDuvbOaAO-OT5rB2Xew` | SBS 드라마 | 0/5 | 0/5 | 0/5 | 0/5 | 5/5 | 0 | 김지상 긁ㅋㅋㅋ #굿파트너2 #GoodPartner2 #sbsdrama — allowed=KR |
+| `UC6erIDuvbOaAO-OT5rB2Xew` | SBS 드라마 | 0/5 | 0/5 | 0/5 | 0/5 | 5/5 | 0 | 어쩌면 둘이 천생연분 일지도.. #굿파트너2 #GoodPartner2 # — allowed=KR |
 | `UC6wiUwl7dPhZOAM92lGgKPg` | KBS 뭉클티비 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
-| `UC78PMQprrZTbU0IlMDsYZPw` | tvN Joy | 2/5 | 2/5 | 2/5 | 2/5 | 5/5 | 0 | 1984년 평범한 가정집에서 약 1,500억 원어치의 마약이?! 눈앞의  — allowed=KR |
+| `UC78PMQprrZTbU0IlMDsYZPw` | tvN Joy | 4/5 | 4/5 | 4/5 | 4/5 | 5/5 | 0 | [예고] 마블의 히어로 토르&스티브 로저스⚡세계관 스터디부터 딸과의 출연 — allowed=KR |
 | `UC7Pc7sflxGNdgh-ep_jlbEg` | 국립중앙박물관 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
-| `UC7lb15P-Hux7A5gBuhCxtuQ` | MBC 드라마 | 2/5 | 2/5 | 2/5 | 2/5 | 5/5 | 0 | [라이어 생존 엔딩] 잊히지 않는 그날의 기억, 그럼에도 다시 살아가기로 — allowed=KR |
-| `UC9w-h_ciMmX64TcLRcb1xPg` | tvN 드라마 | 1/5 | 1/5 | 1/5 | 1/5 | 5/5 | 0 | [스페셜 선공개] 10년을 만나도 사랑 꽉 끼는 연애란 이런 것..❤️‍ — allowed=KR |
+| `UC7lb15P-Hux7A5gBuhCxtuQ` | MBC 드라마 | 5/5 | 5/5 | 2/5 | 5/5 | 5/5 | 0 | [가족관계증명서] ＂언니 오고 있대＂ 임지은에게 들켜버린 한고은X윤희석, — blocked=JP |
+| `UC9w-h_ciMmX64TcLRcb1xPg` | tvN 드라마 | 1/5 | 1/5 | 1/5 | 1/5 | 5/5 | 0 | [#뜨거운안녕] 결혼도 해야 하고 현실도 생각해야지! 조현철의 마음을 흔 — allowed=KR |
 | `UCB9e3pof1o83aa0kkaoeJGA` | it's Live | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
-| `UCC2F35lZ0drUeMJOATXde2g` | 롯데엔터테인먼트 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | [앵그리버드 3: 버드 아일랜드를 지켜라!] 제대로 흥 오른 밤 & 척! — blocked=BY,RU |
-| `UCF4Wxdo3inmxP-Y59wXDsFw` | MBCNEWS | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
+| `UCC2F35lZ0drUeMJOATXde2g` | 롯데엔터테인먼트 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
+| `UCF4Wxdo3inmxP-Y59wXDsFw` | MBCNEWS | 3/5 | 3/5 | 3/5 | 3/5 | 5/5 | 0 | 일어 쓰다 '급영어' 빌었다.. 20대 체포 영상 日 "아..망신" #S — allowed=KR |
 | `UCF8AeLlUbEpKju6v1H6p8Eg` | 한국경제TV | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
 | `UCFCtZJTuJhE18k8IXwmXTYQ` | EBS 다큐 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
 | `UCFL1sCAksD6_7JIZwwHcwjQ` | JTBC Entertainment | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
@@ -78,7 +78,7 @@
 | `UCR5cyf8hncN_AaQPfmvmlgA` | KBS 레전드 케이팝 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
 | `UCR9gReM5VhQ_8brqQrBaVCA` | tvN STORY | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
 | `UCRV0Gb4i99Aj9UiqCE8xlvw` | CJ ENM 영화 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
-| `UCS_hnpJLQTvBkqALgapi_4g` | SBS KPOP | 5/5 | 5/5 | 1/5 | 5/5 | 5/5 | 0 | UNSUNG HERO - 따따블 (feat. 유세윤) ¦ SBS 2612 — blocked=JP |
+| `UCS_hnpJLQTvBkqALgapi_4g` | SBS KPOP | 5/5 | 5/5 | 3/5 | 5/5 | 5/5 | 0 | TWS보컬사²랑해모임(1/42000000) #UP코노2 — blocked=JP |
 | `UCTHCOPwqNfZ0uiKOvFyhGwg` | 연합뉴스TV | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
 | `UCWlV3Lz_55UaX4JsMj-z__Q` | TV조선 뉴스 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
 | `UCXVfodmlGhUpLREncSjuYAw` | KBS 크큭티비 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
@@ -91,9 +91,9 @@
 | `UCfq4V1DAuaojnr2ryvWNysw` | 채널A 뉴스 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
 | `UChY4PXxJI0aJYsGT1X6INWA` | 올끌(MBC 예능) | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
 | `UChlgI3UHCOnwUGzWzbJ3H5w` | YTN | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
-| `UChpjIaEgwtDZtmWEkzFulSA` | KBS 드라마 | 5/5 | 5/5 | 0/5 | 5/5 | 5/5 | 0 | 이세민에게 돌진하는 고구려군 #shorts [문무] ¦ KBS 방송 — blocked=ID,JP,TW |
+| `UChpjIaEgwtDZtmWEkzFulSA` | KBS 드라마 | 5/5 | 5/5 | 1/5 | 5/5 | 5/5 | 0 | 고구려를 지키는 사내가 되어야지 #shorts [문무] ¦ KBS 방송 — blocked=ID,JP,TW |
 | `UCjPqSbyqm5IZEoXu7I-KPag` | KBS 히스토리 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
-| `UCkbJc8jMcTXwhtmN5VMwfXg` | JTBC 드라마 | 4/5 | 4/5 | 4/5 | 4/5 | 5/5 | 0 | [1-2회 하이라이트] 고려의 운명을 짊어진 구슬🔮 '관음보주' 호송을  — allowed=KR |
+| `UCkbJc8jMcTXwhtmN5VMwfXg` | JTBC 드라마 | 4/5 | 4/5 | 4/5 | 4/5 | 5/5 | 0 | [3-4회 하이라이트] 몽골군의 추격 속 호송대의 생사를 건 반격🔥 '유 — allowed=KR |
 | `UCkinYTS9IHqOEwR1Sze2JTw` | SBS 뉴스 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
 | `UCl_tB4AqPkkxuYcJQHz6dMw` | EBS 컬렉션 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
 | `UCmN4xFSlmWw-_d2riM-ep0A` | 국립국악원 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 0 | — |
